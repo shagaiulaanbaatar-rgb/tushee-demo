@@ -1,0 +1,1069 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "constituency-annex",
+      "title": "Сонгуулийн тойрог, мандатын тоог тогтоосон тогтоол",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/files/6be0ee19b89540b8bd0506f81b4fe946/?d=1#page=2",
+      "locator": "112 дугаар тогтоолын хавсралт, PDF 2-р хуудас",
+      "published": "2023-12-21",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "election-roster",
+      "title": "Сонгогдсон 126 гишүүний нэрсийг танилцуулсан тэмдэглэл",
+      "publisher": "Сонгуулийн ерөнхий хороо · Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/files/49bad383209e489d9d7030bed938a731/?d=1#page=22",
+      "locator": "2024 оны 7 дугаар сарын 2-ны анхдугаар чуулган, PDF 22–24-р хуудас",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "election-roster-west",
+      "title": "СЕХ-ноос танилцуулсан тойргийн дүн",
+      "publisher": "Сонгуулийн ерөнхий хороо · Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/files/49bad383209e489d9d7030bed938a731/?d=1#page=22",
+      "locator": "2024 оны 7 дугаар сарын 2-ны анхдугаар чуулган, PDF 22-р хуудас, 1–4-р тойрог",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "election-roster-capital",
+      "title": "СЕХ-ноос танилцуулсан нийслэлийн тойргийн дүн",
+      "publisher": "Сонгуулийн ерөнхий хороо · Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/files/49bad383209e489d9d7030bed938a731/?d=1#page=23",
+      "locator": "2024 оны 7 дугаар сарын 2-ны анхдугаар чуулган, PDF 23-р хуудас, 8–10-р тойрог",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "election-roster-list-dp",
+      "title": "СЕХ-ноос танилцуулсан намын жагсаалтын дүн",
+      "publisher": "Сонгуулийн ерөнхий хороо · Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/files/49bad383209e489d9d7030bed938a731/?d=1#page=23",
+      "locator": "2024 оны 7 дугаар сарын 2-ны анхдугаар чуулган, PDF 23-р хуудас, Ардчилсан нам",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "election-roster-list-other",
+      "title": "СЕХ-ноос танилцуулсан нам, эвслийн жагсаалтын дүн",
+      "publisher": "Сонгуулийн ерөнхий хороо · Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/files/49bad383209e489d9d7030bed938a731/?d=1#page=24",
+      "locator": "2024 оны 7 дугаар сарын 2-ны анхдугаар чуулган, PDF 24-р хуудас, ХҮН нам, ИЗНН, Үндэсний эвсэл",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "election-party-west",
+      "title": "Сонгуулийн эцсийн үр дүн · Нэр дэвшүүлсэн нам",
+      "publisher": "ЕАБХАБ-ын АИХЭГ",
+      "url": "https://cdn.osce.org/sites/default/files/f/documents/3/f/584538.pdf#page=33",
+      "locator": "Хавсралт I, хэвлэмэл 31–32-р хуудас, 1–4-р тойрог",
+      "published": "2024-12-13",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "election-party-capital",
+      "title": "Сонгуулийн эцсийн үр дүн · Нэр дэвшүүлсэн нам",
+      "publisher": "ЕАБХАБ-ын АИХЭГ",
+      "url": "https://cdn.osce.org/sites/default/files/f/documents/3/f/584538.pdf#page=34",
+      "locator": "Хавсралт I, хэвлэмэл 32–33-р хуудас, 8–10-р тойрог",
+      "published": "2024-12-13",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "election-seats",
+      "title": "Сонгогдсон 126 гишүүн үнэмлэхээ гардан авсан тухай",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://old.parliament.mn/nn/62633/",
+      "locator": "Тойргийн 78, нам, эвслийн жагсаалтын 48 суудал",
+      "published": "2024-07-01",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "official-directory",
+      "title": "УИХ-ын гишүүдийн албан ёсны бүртгэл",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/member/list",
+      "locator": "2024–2028 оны бүрэн эрхийн хугацааны гишүүд",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "uchral-pm",
+      "title": "Н.Учралыг Ерөнхий сайдаар томилсон тухай",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://old.parliament.mn/nn/76909/",
+      "locator": "2026 оны 3 дугаар сарын 30-ны нэгдсэн хуралдаан",
+      "published": "2026-03-30",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "uchral-speaker",
+      "title": "Н.Учралыг УИХ-ын даргаар сонгосон тухай",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://old.parliament.mn/nn/76138/",
+      "locator": "2025 оны 11 дүгээр сарын 20-ны нэгдсэн хуралдаан",
+      "published": "2025-11-20",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "uchral-speaker-end",
+      "title": "Н.Учралыг УИХ-ын даргын үүрэгт ажлаас чөлөөлсөн тухай",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://old.parliament.mn/nn/76895/",
+      "locator": "Тогтоол 2026 оны 3 дугаар сарын 30-нд хүчин төгөлдөр болсон",
+      "published": "2026-03-30",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "uchral-education",
+      "title": "Н.Учралын боловсрол, ажилласан байдлын танилцуулга",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://old.parliament.mn/nn/76903/",
+      "locator": "Төрийн байгуулалтын байнгын хорооны танилцуулга",
+      "published": "2026-03-30",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "battsetseg-office",
+      "title": "Засгийн газрын гишүүдийн томилгооны тэмдэглэл",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/files/9070e178ce0e4d58b2c9d233e56e5c6d/?d=1#page=110",
+      "locator": "2026 оны 4 дүгээр сарын 3-ны нэгдсэн хуралдаан, PDF 110-р хуудас",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "battsetseg-cv",
+      "title": "Б.Батцэцэгийн УИХ-д нийтэлсэн намтар",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://old.parliament.mn/en/cv/418/",
+      "locator": "Боловсрол, ажлын туршлага, цахим шуудан",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "byambatsogt-speaker",
+      "title": "С.Бямбацогтыг УИХ-ын даргаар сонгосон тухай",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://old.parliament.mn/nn/76954/",
+      "locator": "2026 оны 4 дүгээр сарын 3-ны нэгдсэн хуралдаан",
+      "published": "2026-04-03",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "tsenguun-cv",
+      "title": "С.Цэнгүүний УИХ-д нийтэлсэн намтар",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://old.parliament.mn/cv/385/",
+      "locator": "Боловсрол, ажлын туршлага, цахим шуудан",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "tsenguun-committee",
+      "title": "Эдийн засгийн байнгын хорооны хуралдааны тэмдэглэл",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/files/C53A3249-3061-4CF4-8974-622830F3E5ED#page=99",
+      "locator": "2026 оны 6 дугаар сарын 24-ний хуралдаан, PDF 99-р хуудас",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "office-update-december",
+      "title": "Ерөнхий сайд Н.Учрал УИХ-д тогтоолын төсөл өргөн мэдүүлсэн тухай",
+      "publisher": "Монгол Улсын Засгийн газар",
+      "url": "https://mongolia.gov.mn/news/view/27924",
+      "locator": "Эхний догол мөрөнд Ерөнхий сайд Н.Учрал, УИХ-ын дарга С.Бямбацогтын албан тушаалыг дурдсан",
+      "published": "2026-12-01",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "uchral-portrait",
+      "title": "Н.Учралын 2026 оны албан ёсны хөрөг",
+      "publisher": "Монгол Улсын Засгийн газар · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Nyam-Osoryn_Uchral,_Official_Portrait_2026_(cropped).png",
+      "locator": "Тайрч зассан хувилбар · Хэмжээг багасгасан · CC BY 4.0",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "battsetseg-portrait",
+      "title": "Б.Батцэцэгийн албан уулзалтын гэрэл зураг",
+      "publisher": "АНУ-ын Төрийн департамент · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Batmunkh_Battsetseg,_Foreign_Minister_of_Mongolia_at_the_Department_of_State_in_Washington,_D.C._on_July_23,_2024_(cropped).jpg",
+      "locator": "Freddie Everett · 2024 оны 7 дугаар сарын 23 · Нийтийн өмч",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "byambatsogt-portrait",
+      "title": "С.Бямбацогтын 2026 оны албан ёсны хөрөг",
+      "publisher": "Монгол Улсын Их Хурал · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sandagiin_Byambatsogt,_official_portrait_as_Chairman_of_the_State_Great_Khural.jpg",
+      "locator": "Parliament.mn · CC BY 4.0",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "dorjkhand-portrait",
+      "title": "Т.Доржхандын гэрэл зураг",
+      "publisher": "Bilguunamarbayar · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Dorjkhand_(Mongolian_MP).jpg",
+      "locator": "2020 оны 6 дугаар сарын 1 · CC BY-SA 4.0",
+      "checked": "2026-12-04"
+    }
+  ],
+  "parties": [
+    {
+      "id": "mpp",
+      "name": "Монгол Ардын нам",
+      "aliases": [
+        "МАН",
+        "MPP",
+        "Mongolian People's Party"
+      ],
+      "color": "#b44545"
+    },
+    {
+      "id": "dp",
+      "name": "Ардчилсан нам",
+      "aliases": [
+        "АН",
+        "DP",
+        "Democratic Party"
+      ],
+      "color": "#3c6db6"
+    },
+    {
+      "id": "hun",
+      "name": "ХҮН нам",
+      "aliases": [
+        "ХҮН",
+        "HUN",
+        "HUN Party"
+      ],
+      "color": "#8156a3"
+    },
+    {
+      "id": "national-coalition",
+      "name": "Үндэсний эвсэл",
+      "aliases": [
+        "National Coalition",
+        "ҮЭ"
+      ],
+      "color": "#bf7617"
+    },
+    {
+      "id": "cwgp",
+      "name": "Иргэний зориг ногоон нам",
+      "aliases": [
+        "ИЗНН",
+        "CWGP",
+        "Civil Will–Green Party",
+        "Civil Will Green Party"
+      ],
+      "color": "#187d58"
+    }
+  ],
+  "constituencies": [
+    {
+      "id": 1,
+      "seats": 9,
+      "sourceId": "constituency-annex"
+    },
+    {
+      "id": 2,
+      "seats": 10,
+      "sourceId": "constituency-annex"
+    },
+    {
+      "id": 3,
+      "seats": 3,
+      "sourceId": "constituency-annex"
+    },
+    {
+      "id": 4,
+      "seats": 8,
+      "sourceId": "constituency-annex"
+    },
+    {
+      "id": 5,
+      "seats": 10,
+      "sourceId": "constituency-annex"
+    },
+    {
+      "id": 6,
+      "seats": 7,
+      "sourceId": "constituency-annex"
+    },
+    {
+      "id": 7,
+      "seats": 7,
+      "sourceId": "constituency-annex"
+    },
+    {
+      "id": 8,
+      "seats": 5,
+      "sourceId": "constituency-annex"
+    },
+    {
+      "id": 9,
+      "seats": 3,
+      "sourceId": "constituency-annex"
+    },
+    {
+      "id": 10,
+      "seats": 6,
+      "sourceId": "constituency-annex"
+    },
+    {
+      "id": 11,
+      "seats": 5,
+      "sourceId": "constituency-annex"
+    },
+    {
+      "id": 12,
+      "seats": 3,
+      "sourceId": "constituency-annex"
+    },
+    {
+      "id": 13,
+      "seats": 2,
+      "sourceId": "constituency-annex"
+    }
+  ],
+  "places": [
+    {
+      "id": "arkhangai",
+      "name": "Архангай аймаг",
+      "type": "aimag",
+      "constituency": 1,
+      "aliases": [
+        "Архангай",
+        "Arkhangai"
+      ]
+    },
+    {
+      "id": "bayankhongor",
+      "name": "Баянхонгор аймаг",
+      "type": "aimag",
+      "constituency": 1,
+      "aliases": [
+        "Баянхонгор",
+        "Bayankhongor"
+      ]
+    },
+    {
+      "id": "uvurkhangai",
+      "name": "Өвөрхангай аймаг",
+      "type": "aimag",
+      "constituency": 1,
+      "aliases": [
+        "Өвөрхангай",
+        "Uvurkhangai",
+        "Övörkhangai"
+      ]
+    },
+    {
+      "id": "govi-altai",
+      "name": "Говь-Алтай аймаг",
+      "type": "aimag",
+      "constituency": 2,
+      "aliases": [
+        "Говь-Алтай",
+        "Govi-Altai",
+        "Gobi-Altai"
+      ]
+    },
+    {
+      "id": "zavkhan",
+      "name": "Завхан аймаг",
+      "type": "aimag",
+      "constituency": 2,
+      "aliases": [
+        "Завхан",
+        "Zavkhan"
+      ]
+    },
+    {
+      "id": "uvs",
+      "name": "Увс аймаг",
+      "type": "aimag",
+      "constituency": 2,
+      "aliases": [
+        "Увс",
+        "Uvs"
+      ]
+    },
+    {
+      "id": "khovd",
+      "name": "Ховд аймаг",
+      "type": "aimag",
+      "constituency": 2,
+      "aliases": [
+        "Ховд",
+        "Khovd"
+      ]
+    },
+    {
+      "id": "bayan-ulgii",
+      "name": "Баян-Өлгий аймаг",
+      "type": "aimag",
+      "constituency": 3,
+      "aliases": [
+        "Баян-Өлгий",
+        "Bayan-Ulgii",
+        "Bayan-Ölgii"
+      ]
+    },
+    {
+      "id": "bulgan",
+      "name": "Булган аймаг",
+      "type": "aimag",
+      "constituency": 4,
+      "aliases": [
+        "Булган",
+        "Bulgan"
+      ]
+    },
+    {
+      "id": "orkhon",
+      "name": "Орхон аймаг",
+      "type": "aimag",
+      "constituency": 4,
+      "aliases": [
+        "Орхон",
+        "Orkhon"
+      ]
+    },
+    {
+      "id": "khuvsgul",
+      "name": "Хөвсгөл аймаг",
+      "type": "aimag",
+      "constituency": 4,
+      "aliases": [
+        "Хөвсгөл",
+        "Khuvsgul",
+        "Khövsgöl"
+      ]
+    },
+    {
+      "id": "darkhan-uul",
+      "name": "Дархан-Уул аймаг",
+      "type": "aimag",
+      "constituency": 5,
+      "aliases": [
+        "Дархан-Уул",
+        "Darkhan-Uul",
+        "Дархан"
+      ]
+    },
+    {
+      "id": "selenge",
+      "name": "Сэлэнгэ аймаг",
+      "type": "aimag",
+      "constituency": 5,
+      "aliases": [
+        "Сэлэнгэ",
+        "Selenge"
+      ]
+    },
+    {
+      "id": "tuv",
+      "name": "Төв аймаг",
+      "type": "aimag",
+      "constituency": 5,
+      "aliases": [
+        "Төв",
+        "Tuv",
+        "Töv"
+      ]
+    },
+    {
+      "id": "dornod",
+      "name": "Дорнод аймаг",
+      "type": "aimag",
+      "constituency": 6,
+      "aliases": [
+        "Дорнод",
+        "Dornod"
+      ]
+    },
+    {
+      "id": "sukhbaatar-aimag",
+      "name": "Сүхбаатар аймаг",
+      "type": "aimag",
+      "constituency": 6,
+      "aliases": [
+        "Сүхбаатар",
+        "Sukhbaatar aimag",
+        "Sükhbaatar province",
+        "Sukhbaatar"
+      ]
+    },
+    {
+      "id": "khentii",
+      "name": "Хэнтий аймаг",
+      "type": "aimag",
+      "constituency": 6,
+      "aliases": [
+        "Хэнтий",
+        "Khentii"
+      ]
+    },
+    {
+      "id": "govisumber",
+      "name": "Говьсүмбэр аймаг",
+      "type": "aimag",
+      "constituency": 7,
+      "aliases": [
+        "Говьсүмбэр",
+        "Govisumber",
+        "Govisümber"
+      ]
+    },
+    {
+      "id": "dornogovi",
+      "name": "Дорноговь аймаг",
+      "type": "aimag",
+      "constituency": 7,
+      "aliases": [
+        "Дорноговь",
+        "Dornogovi"
+      ]
+    },
+    {
+      "id": "dundgovi",
+      "name": "Дундговь аймаг",
+      "type": "aimag",
+      "constituency": 7,
+      "aliases": [
+        "Дундговь",
+        "Dundgovi"
+      ]
+    },
+    {
+      "id": "umnugovi",
+      "name": "Өмнөговь аймаг",
+      "type": "aimag",
+      "constituency": 7,
+      "aliases": [
+        "Өмнөговь",
+        "Umnugovi",
+        "Ömnögovi"
+      ]
+    },
+    {
+      "id": "bayanzurkh",
+      "name": "Баянзүрх дүүрэг",
+      "type": "district",
+      "constituency": 8,
+      "aliases": [
+        "Баянзүрх",
+        "БЗД",
+        "Bayanzurkh",
+        "Bayanzürkh"
+      ]
+    },
+    {
+      "id": "bayangol",
+      "name": "Баянгол дүүрэг",
+      "type": "district",
+      "constituency": 9,
+      "aliases": [
+        "Баянгол",
+        "БГД",
+        "Bayangol"
+      ]
+    },
+    {
+      "id": "sukhbaatar-district",
+      "name": "Сүхбаатар дүүрэг",
+      "type": "district",
+      "constituency": 10,
+      "aliases": [
+        "Сүхбаатар",
+        "СБД",
+        "Sukhbaatar district",
+        "Sükhbaatar district",
+        "Sukhbaatar"
+      ]
+    },
+    {
+      "id": "chingeltei",
+      "name": "Чингэлтэй дүүрэг",
+      "type": "district",
+      "constituency": 10,
+      "aliases": [
+        "Чингэлтэй",
+        "ЧД",
+        "Chingeltei"
+      ]
+    },
+    {
+      "id": "songinokhairkhan",
+      "name": "Сонгинохайрхан дүүрэг",
+      "type": "district",
+      "constituency": 11,
+      "aliases": [
+        "Сонгинохайрхан",
+        "СХД",
+        "Songinokhairkhan"
+      ]
+    },
+    {
+      "id": "khan-uul",
+      "name": "Хан-Уул дүүрэг",
+      "type": "district",
+      "constituency": 12,
+      "aliases": [
+        "Хан-Уул",
+        "ХУД",
+        "Khan-Uul"
+      ]
+    },
+    {
+      "id": "baganuur",
+      "name": "Багануур дүүрэг",
+      "type": "district",
+      "constituency": 13,
+      "aliases": [
+        "Багануур",
+        "БНД",
+        "Baganuur"
+      ]
+    },
+    {
+      "id": "bagakhangai",
+      "name": "Багахангай дүүрэг",
+      "type": "district",
+      "constituency": 13,
+      "aliases": [
+        "Багахангай",
+        "БХД",
+        "Bagakhangai"
+      ]
+    },
+    {
+      "id": "nalaikh",
+      "name": "Налайх дүүрэг",
+      "type": "district",
+      "constituency": 13,
+      "aliases": [
+        "Налайх",
+        "НД",
+        "Nalaikh"
+      ]
+    }
+  ],
+  "members": [
+    {
+      "id": "mp-001",
+      "slug": "battsetseg",
+      "name": "Батмөнхийн Батцэцэг",
+      "shortName": "Б.Батцэцэг",
+      "aliases": [
+        "Battsetseg",
+        "Batmunkh Battsetseg",
+        "Batmönkhiin Battsetseg"
+      ],
+      "partyId": "mpp",
+      "mandate": "district",
+      "constituency": 1,
+      "sourceId": "election-roster-west",
+      "partySourceId": "election-party-west",
+      "short": false,
+      "portrait": {
+        "src": "/images/portraits/battsetseg.jpg",
+        "credit": "Freddie Everett · АНУ-ын Төрийн департамент · Нийтийн өмч",
+        "sourceId": "battsetseg-portrait"
+      },
+      "education": [
+        {
+          "title": "Олон улсын харилцааны бакалавр · Монгол Улсын Их Сургууль",
+          "date": "1996",
+          "sourceId": "battsetseg-cv"
+        }
+      ],
+      "career": [
+        {
+          "title": "Гадаад харилцааны дэд сайд (2016–2020)",
+          "date": "2016",
+          "sourceId": "battsetseg-cv"
+        },
+        {
+          "title": "Гадаад харилцааны сайд (2021–2024)",
+          "date": "2021",
+          "sourceId": "battsetseg-cv"
+        }
+      ],
+      "roles": [
+        {
+          "title": "Гадаад харилцааны сайд",
+          "start": "2026-04-03",
+          "asOf": "2026-04-03",
+          "sourceId": "battsetseg-office"
+        }
+      ],
+      "contact": {
+        "label": "battsetseg@parliament.mn",
+        "url": "https://old.parliament.mn/en/cv/418/",
+        "sourceId": "battsetseg-cv"
+      }
+    },
+    {
+      "id": "mp-002",
+      "slug": "byambatsogt",
+      "name": "Сандагийн Бямбацогт",
+      "shortName": "С.Бямбацогт",
+      "aliases": [
+        "Byambatsogt",
+        "Sandagiin Byambatsogt",
+        "Byambatsogt Sandag"
+      ],
+      "partyId": "mpp",
+      "mandate": "district",
+      "constituency": 2,
+      "sourceId": "election-roster-west",
+      "partySourceId": "election-party-west",
+      "short": false,
+      "portrait": {
+        "src": "/images/portraits/byambatsogt.jpg",
+        "credit": "Parliament.mn · CC BY 4.0",
+        "sourceId": "byambatsogt-portrait"
+      },
+      "roles": [
+        {
+          "title": "Улсын Их Хурлын дарга",
+          "start": "2026-04-03",
+          "asOf": "2026-12-01",
+          "sourceId": "byambatsogt-speaker",
+          "asOfSourceId": "office-update-december"
+        }
+      ]
+    },
+    {
+      "id": "mp-003",
+      "slug": "purevdorj",
+      "name": "Бөхчулууны Пүрэвдорж",
+      "shortName": "Б.Пүрэвдорж",
+      "aliases": [
+        "Purevdorj",
+        "Pürevdorj",
+        "Bukhchuluunii Purevdorj"
+      ],
+      "partyId": "dp",
+      "mandate": "district",
+      "constituency": 2,
+      "sourceId": "election-roster-west",
+      "partySourceId": "election-party-west",
+      "short": false
+    },
+    {
+      "id": "mp-004",
+      "slug": "tsogtgerel",
+      "name": "Одонгийн Цогтгэрэл",
+      "shortName": "О.Цогтгэрэл",
+      "aliases": [
+        "Tsogtgerel",
+        "Odongiin Tsogtgerel"
+      ],
+      "partyId": "dp",
+      "mandate": "district",
+      "constituency": 2,
+      "sourceId": "election-roster-west",
+      "partySourceId": "election-party-west",
+      "short": false
+    },
+    {
+      "id": "mp-005",
+      "slug": "bat-erdene",
+      "name": "Жадамбын Бат-Эрдэнэ",
+      "shortName": "Ж.Бат-Эрдэнэ",
+      "aliases": [
+        "Bat-Erdene",
+        "Baterdene",
+        "Jadambyn Bat-Erdene"
+      ],
+      "partyId": "mpp",
+      "mandate": "district",
+      "constituency": 4,
+      "sourceId": "election-roster-west",
+      "partySourceId": "election-party-west",
+      "short": false
+    },
+    {
+      "id": "mp-006",
+      "slug": "naranbayar",
+      "name": "Пүрэвсүрэнгийн Наранбаяр",
+      "shortName": "П.Наранбаяр",
+      "aliases": [
+        "Naranbayar",
+        "Purevsurengiin Naranbayar"
+      ],
+      "partyId": "hun",
+      "mandate": "district",
+      "constituency": 8,
+      "sourceId": "election-roster-capital",
+      "partySourceId": "election-party-capital",
+      "short": false
+    },
+    {
+      "id": "mp-007",
+      "slug": "uchral",
+      "name": "Ням-Осорын Учрал",
+      "shortName": "Н.Учрал",
+      "aliases": [
+        "Uchral",
+        "Nyam-Osoryn Uchral",
+        "Uchral Nyam-Osor",
+        "Нямосорын Учрал"
+      ],
+      "partyId": "mpp",
+      "mandate": "district",
+      "constituency": 10,
+      "sourceId": "election-roster-capital",
+      "partySourceId": "election-party-capital",
+      "short": false,
+      "portrait": {
+        "src": "/images/portraits/uchral.webp",
+        "credit": "Монгол Улсын Засгийн газар · Тайрч зассан хувилбар · CC BY 4.0",
+        "sourceId": "uchral-portrait"
+      },
+      "roles": [
+        {
+          "title": "Монгол Улсын Ерөнхий сайд",
+          "start": "2026-03-30",
+          "asOf": "2026-12-01",
+          "sourceId": "uchral-pm",
+          "asOfSourceId": "office-update-december"
+        },
+        {
+          "title": "Улсын Их Хурлын дарга",
+          "start": "2025-11-20",
+          "asOf": "2026-03-30",
+          "sourceId": "uchral-speaker",
+          "end": "2026-03-30",
+          "endSourceId": "uchral-speaker-end"
+        }
+      ],
+      "education": [
+        {
+          "title": "Эрх зүй · Их Засаг их сургууль",
+          "date": "2007",
+          "sourceId": "uchral-education"
+        },
+        {
+          "title": "Бизнесийн удирдлага, олон улсын менежментийн магистр",
+          "date": "2010",
+          "sourceId": "uchral-education"
+        },
+        {
+          "title": "Түүхийн ухааны доктор",
+          "date": "2013",
+          "sourceId": "uchral-education"
+        }
+      ],
+      "career": [
+        {
+          "title": "Цахим хөгжил, харилцаа холбооны сайд (2022–2024)",
+          "date": "2022",
+          "sourceId": "uchral-education"
+        },
+        {
+          "title": "Засгийн газрын Хэрэг эрхлэх газрын дарга (2024–2025)",
+          "date": "2024",
+          "sourceId": "uchral-education"
+        }
+      ],
+      "profession": {
+        "title": "Эрх зүйч",
+        "sourceId": "uchral-education"
+      }
+    },
+    {
+      "id": "mp-008",
+      "slug": "dorjkhand",
+      "name": "Тогмидын Доржханд",
+      "shortName": "Т.Доржханд",
+      "aliases": [
+        "Dorjkhand",
+        "Togmidyn Dorjkhand",
+        "Dorjkhand Togmid"
+      ],
+      "partyId": "hun",
+      "mandate": "list",
+      "constituency": null,
+      "sourceId": "election-roster-list-other",
+      "partySourceId": "election-roster-list-other",
+      "short": false,
+      "portrait": {
+        "src": "/images/portraits/dorjkhand.jpg",
+        "credit": "Bilguunamarbayar · CC BY-SA 4.0",
+        "sourceId": "dorjkhand-portrait"
+      },
+      "roles": [
+        {
+          "title": "Монгол Улсын Шадар сайд",
+          "start": "2026-04-03",
+          "asOf": "2026-04-03",
+          "sourceId": "battsetseg-office"
+        }
+      ]
+    },
+    {
+      "id": "mp-009",
+      "slug": "batbaatar",
+      "name": "Батын Батбаатар",
+      "shortName": "Б.Батбаатар",
+      "aliases": [
+        "Batbaatar",
+        "Batyn Batbaatar",
+        "Batbaatar Bat"
+      ],
+      "partyId": "cwgp",
+      "mandate": "list",
+      "constituency": null,
+      "sourceId": "election-roster-list-other",
+      "partySourceId": "election-roster-list-other",
+      "short": false
+    },
+    {
+      "id": "mp-010",
+      "slug": "tsenguun",
+      "name": "Саруулсайханы Цэнгүүн",
+      "shortName": "С.Цэнгүүн",
+      "aliases": [
+        "Tsenguun",
+        "Tsengüün",
+        "Tsenguun Saruulsaikhan",
+        "Saruulsaikhany Tsengüün",
+        "Saruulsaikhany Tsenguun",
+        "S. Tsenguun"
+      ],
+      "partyId": "dp",
+      "mandate": "list",
+      "constituency": null,
+      "sourceId": "election-roster-list-dp",
+      "partySourceId": "election-roster-list-dp",
+      "short": false,
+      "education": [
+        {
+          "title": "Бизнесийн удирдлага, маркетингийн менежментийн бакалавр · ШУТИС",
+          "date": "2017",
+          "sourceId": "tsenguun-cv"
+        },
+        {
+          "title": "Санхүүгийн менежментийн магистр · СЭЗИС",
+          "date": "2022",
+          "sourceId": "tsenguun-cv"
+        }
+      ],
+      "career": [
+        {
+          "title": "Маркетингийн менежер · Атмор ХХК",
+          "date": "2017",
+          "sourceId": "tsenguun-cv"
+        },
+        {
+          "title": "Гүйцэтгэх захирал · Штаб Левел ХХК",
+          "date": "2020",
+          "sourceId": "tsenguun-cv"
+        },
+        {
+          "title": "Төлөөлөн удирдах зөвлөлийн дарга · Атмор ХХК",
+          "date": "2022",
+          "sourceId": "tsenguun-cv"
+        }
+      ],
+      "profession": {
+        "title": "Маркетингийн менежмент",
+        "sourceId": "tsenguun-cv"
+      },
+      "committee": {
+        "title": "Эдийн засгийн байнгын хороо",
+        "sourceId": "tsenguun-committee"
+      },
+      "contact": {
+        "label": "tsenguun@parliament.mn",
+        "url": "https://parliament.mn/member/113",
+        "sourceId": "tsenguun-cv"
+      }
+    },
+    {
+      "id": "mp-011",
+      "slug": "batnairamdal",
+      "name": "Отгоншарын Батнайрамдал",
+      "shortName": "О.Батнайрамдал",
+      "aliases": [
+        "Batnairamdal",
+        "Otgonsharyn Batnairamdal"
+      ],
+      "partyId": "mpp",
+      "mandate": "district",
+      "constituency": 10,
+      "sourceId": "election-roster-capital",
+      "partySourceId": "election-party-capital",
+      "short": true
+    },
+    {
+      "id": "mp-012",
+      "slug": "baatarkhuu",
+      "name": "Цэндийн Баатархүү",
+      "shortName": "Ц.Баатархүү",
+      "aliases": [
+        "Baatarkhuu",
+        "Baatarkhüü",
+        "Tsendiin Baatarkhuu"
+      ],
+      "partyId": "dp",
+      "mandate": "district",
+      "constituency": 10,
+      "sourceId": "election-roster-capital",
+      "partySourceId": "election-party-capital",
+      "short": true
+    },
+    {
+      "id": "mp-013",
+      "slug": "batsumberel",
+      "name": "Нацагдоржийн Батсүмбэрэл",
+      "shortName": "Н.Батсүмбэрэл",
+      "aliases": [
+        "Batsumberel",
+        "Batsümberel",
+        "Natsagdorj Batsumberel"
+      ],
+      "partyId": "mpp",
+      "mandate": "district",
+      "constituency": 10,
+      "sourceId": "election-roster-capital",
+      "partySourceId": "election-party-capital",
+      "short": true
+    },
+    {
+      "id": "mp-014",
+      "slug": "tsogtbaatar",
+      "name": "Дамдины Цогтбаатар",
+      "shortName": "Д.Цогтбаатар",
+      "aliases": [
+        "Tsogtbaatar",
+        "Damdiny Tsogtbaatar",
+        "Damdin Tsogtbaatar",
+        "Дам.Цогтбаатар"
+      ],
+      "partyId": "mpp",
+      "mandate": "district",
+      "constituency": 10,
+      "sourceId": "election-roster-capital",
+      "partySourceId": "election-party-capital",
+      "short": true
+    },
+    {
+      "id": "mp-015",
+      "slug": "bolormaa",
+      "name": "Хөххүүгийн Болормаа",
+      "shortName": "Х.Болормаа",
+      "aliases": [
+        "Bolormaa",
+        "Khukhkhuugiin Bolormaa"
+      ],
+      "partyId": "dp",
+      "mandate": "district",
+      "constituency": 10,
+      "sourceId": "election-roster-capital",
+      "partySourceId": "election-party-capital",
+      "short": true
+    }
+  ]
+}

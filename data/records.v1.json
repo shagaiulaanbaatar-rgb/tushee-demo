@@ -1,0 +1,513 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "src-budget-submission",
+      "title": "Төсвийн тухай хуульд нэмэлт, өөрчлөлт оруулах тухай хуулийн төслийг өргөн мэдүүлэв",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/news/tosviin-tukhai-khuuld-nemelt-oorchlolt-oruulakh-tukhai-khuuliin-tosliig-orgon-meduulev-1",
+      "locator": "Мэдээний эхний догол мөр",
+      "published": "2026-09-29",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-budget-sponsors",
+      "title": "Төсвийн хуулийн төслийн санаачлагчдын бүртгэл",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://lawforum.parliament.mn/project/11175/",
+      "locator": "Төслийн дугаар 11175, «Төслийн хэрэглэгчид» хэсэг",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-budget-amendment-text",
+      "title": "Төсвийн тухай хуульд нэмэлт, өөрчлөлт оруулах тухай төслийн эх",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://d.parliament.mn/tusul/0fce14fa-ec41-4412-92fe-6b1e754b5948",
+      "locator": "Эх бичвэр дээрх огноо 2026.09.28",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-budget-amendment-discussion",
+      "title": "2026 оны 10 дугаар сарын 22-ны чуулганы тойм",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/news/undsen-khuuliin-tsetsiin-2026-ony-06-dugaar-dugnelttei-taniltslaa",
+      "locator": "Төсвийн тухай хуулийн төслийг хэлэлцэх эсэх хэсэг",
+      "published": "2026-10-22",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-budget-amendment-decision",
+      "title": "2026 оны 10 дугаар сарын 23-ны чуулганы тойм",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/news/uls-toriin-khils-kheregt-khelmegdegchdiig-tsagaatgakh-tedend-nokhon-olgovor-olgokh-tukhai-khuuld-nemelt-oorchlolt-oruulakh-tukhai-bolon-geree-soerkhon-batlakh-tukhai-khuuliig-etseslen-batallaa",
+      "locator": "Төсвийн тухай хуулийн төслийг хэлэлцэх эсэх санал хураалт",
+      "published": "2026-10-23",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-budget-annual-submission",
+      "title": "2025 оны 11 дүгээр сарын 12-ны нэгдсэн хуралдааны тэмдэглэл",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/files/87ca927c83b74fbca000cf42d26fdc61/?d=1#page=2",
+      "locator": "PDF-ийн 2-р нүүр, хэлэлцэх асуудлын жагсаалтын 3 дахь хэсэг",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-budget-annual-attendance",
+      "title": "2025 оны 11 дүгээр сарын 12-ны нэгдсэн хуралдааны ирц",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/files/87ca927c83b74fbca000cf42d26fdc61/?d=1#page=3",
+      "locator": "PDF-ийн 3-р нүүр, тэмдэглэлийн 2-р хуудас",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-budget-annual-final",
+      "title": "2026 оны улсын төсвийг бүхэлд нь батлах санал хураалт",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://parliament.mn/files/87ca927c83b74fbca000cf42d26fdc61/?d=1#page=59",
+      "locator": "PDF-ийн 59-р нүүр, тэмдэглэлийн 58-р хуудас",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-budget-annual-rollcall",
+      "title": "2026 оны улсын төсвийн нэрсийн санал хураалт",
+      "publisher": "UIH.mn",
+      "url": "https://www.uih.mn/h/580/sanal/",
+      "locator": "«Дэмжсэн», «Татгалзсан», «Оролцоогүй» хэсгүүд",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-budget-annual-law",
+      "title": "Монгол Улсын 2026 оны төсвийн тухай хууль",
+      "publisher": "Эрх зүйн мэдээллийн нэгдсэн систем",
+      "url": "https://legalinfo.mn/mn/detail?lawId=17434225418322",
+      "locator": "Хуулийн дугаар 17434225418322",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-budget-annual-draft",
+      "title": "Монгол Улсын 2026 оны төсвийн тухай хуулийн төсөл",
+      "publisher": "Монгол Улсын Их Хурал",
+      "url": "https://lawforum.parliament.mn/project/850/",
+      "locator": "Төслийн дугаар 850, 2025.09.01-ний эх бичвэр",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-budget-amendment-return",
+      "title": "Хуулийн төсөл буцаах тухай · УИХ-ын 70 дугаар тогтоол",
+      "publisher": "Монгол Улсын Их Хурал · Төрийн мэдээлэл",
+      "url": "https://catalog.parliament.mn/uploads/media/magazine/42/113/c1bfaf2f-8d9f-46a1-b71c-5f58f70d77ca/%D0%A2%D3%A9%D1%80%D0%B8%D0%B9%D0%BD-%D0%BC%D1%8D%D0%B4%D1%8D%D1%8D%D0%BB%D1%8D%D0%BB-2026-%D0%BE%D0%BD%D1%8B-11-%D0%B4%D2%AF%D0%B3%D0%B0%D0%B0%D1%80-%D1%81%D0%B0%D1%80%D1%8B%D0%BD-13-42-%281437%29/1/",
+      "locator": "2026 оны №42 (1437), хэвлэмэл 3103-р хуудас",
+      "published": "2026-11-13",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-iaac-public",
+      "title": "Хөрөнгө, орлогын мэдүүлгийн ил тод байдлын цахим систем",
+      "publisher": "Авлигатай тэмцэх газар",
+      "url": "https://xacxom.iaac.mn/xacxom",
+      "locator": "Байгууллага: Улсын Их Хурал. Тайлант он: 2025. Овог, нэрээр хайна.",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-iaac-tsenguun",
+      "title": "С.Цэнгүүн · ХАСХОМ-ын бүртгэл",
+      "publisher": "Авлигатай тэмцэх газар",
+      "url": "https://xacxom.iaac.mn/xacxom/5852440",
+      "locator": "Хувийн бүртгэлийн холбоос. Тайлант 2025 оныг сонгож үзнэ.",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-iaac-anar",
+      "title": "Ч.Анар · ХАСХОМ-ын бүртгэл",
+      "publisher": "Авлигатай тэмцэх газар",
+      "url": "https://xacxom.iaac.mn/xacxom/5860767",
+      "locator": "Хувийн бүртгэлийн холбоос. Тайлант 2025 оныг сонгож үзнэ.",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-iaac-luvsanjamts",
+      "title": "Г.Лувсанжамц · ХАСХОМ-ын бүртгэл",
+      "publisher": "Авлигатай тэмцэх газар",
+      "url": "https://xacxom.iaac.mn/xacxom/5834295",
+      "locator": "Хувийн бүртгэлийн холбоос. Тайлант 2025 оныг сонгож үзнэ.",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-iaac-munkhsoyol",
+      "title": "Б.Мөнхсоёл · ХАСХОМ-ын бүртгэл",
+      "publisher": "Авлигатай тэмцэх газар",
+      "url": "https://xacxom.iaac.mn/xacxom/5859804",
+      "locator": "Хувийн бүртгэлийн холбоос. Тайлант 2025 оныг сонгож үзнэ.",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-iaac-khosbayar",
+      "title": "Г.Хосбаяр · ХАСХОМ-ын бүртгэл",
+      "publisher": "Авлигатай тэмцэх газар",
+      "url": "https://xacxom.iaac.mn/xacxom/5857024",
+      "locator": "Хувийн бүртгэлийн холбоос. Тайлант 2025 оныг сонгож үзнэ.",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-iaac-baatarkhuu",
+      "title": "Ц.Баатархүү · ХАСХОМ-ын бүртгэл",
+      "publisher": "Авлигатай тэмцэх газар",
+      "url": "https://xacxom.iaac.mn/xacxom/5881959",
+      "locator": "Хувийн бүртгэлийн холбоос. Тайлант 2025 оныг сонгож үзнэ.",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-iaac-batnairamdal",
+      "title": "О.Батнайрамдал · ХАСХОМ-ын бүртгэл",
+      "publisher": "Авлигатай тэмцэх газар",
+      "url": "https://xacxom.iaac.mn/xacxom/5864712",
+      "locator": "Хувийн бүртгэлийн холбоос. Тайлант 2025 оныг сонгож үзнэ.",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "src-iaac-naranbayar",
+      "title": "П.Наранбаяр · ХАСХОМ-ын бүртгэл",
+      "publisher": "Авлигатай тэмцэх газар",
+      "url": "https://xacxom.iaac.mn/xacxom/5872881",
+      "locator": "Хувийн бүртгэлийн холбоос. Тайлант 2025 оныг сонгож үзнэ.",
+      "checked": "2026-12-04"
+    }
+  ],
+  "bills": [
+    {
+      "id": "bill-budget-transparency-2026",
+      "title": "Төсвийн тухай хуульд нэмэлт, өөрчлөлт оруулах тухай",
+      "summary": "Улсын төсвийн хөрөнгө оруулалтыг үнэлж эрэмбэлэх, төсвийн задаргааг нийтэд нээлттэй болгох зохицуулалтыг тусгасан төсөл.",
+      "stages": [
+        {
+          "status": "submitted",
+          "label": "Өргөн мэдүүлсэн",
+          "date": "2026-09-29",
+          "sourceId": "src-budget-submission",
+          "description": "С.Цэнгүүн, Ч.Анар, Г.Лувсанжамц, Б.Мөнхсоёл, Г.Хосбаяр нар УИХ-ын дэд дарга Ж.Бат-Эрдэнэд төслийг өргөн мэдүүлэв."
+        },
+        {
+          "status": "under_discussion",
+          "label": "Хэлэлцэх эсэхийг хэлэлцсэн",
+          "date": "2026-10-22",
+          "sourceId": "src-budget-amendment-discussion",
+          "description": "Нэгдсэн хуралдаанаар төслийн үзэл баримтлалыг хэлэлцэж, санал хураалтыг дараагийн өдөр хийхээр товлов."
+        },
+        {
+          "status": "rejected",
+          "label": "Хэлэлцэхийг дэмжээгүй",
+          "date": "2026-10-23",
+          "sourceId": "src-budget-amendment-return",
+          "description": "Нэгдсэн хуралдаанаар төслийг үзэл баримтлалын хүрээнд үргэлжлүүлэн хэлэлцэх санал олонхын дэмжлэг аваагүй тул төслийг санаачлагчдад буцаав."
+        }
+      ],
+      "participants": [
+        {
+          "name": "С.Цэнгүүн",
+          "memberId": "mp-010",
+          "role": "sponsor",
+          "label": "Хамтран санаачлагч, өргөн мэдүүлсэн",
+          "sourceId": "src-budget-sponsors",
+          "date": "2026-09-29",
+          "submissionSourceId": "src-budget-submission",
+          "declarationSourceId": "src-iaac-tsenguun"
+        },
+        {
+          "name": "Ч.Анар",
+          "role": "sponsor",
+          "label": "Хамтран санаачлагч, өргөн мэдүүлсэн",
+          "sourceId": "src-budget-sponsors",
+          "date": "2026-09-29",
+          "submissionSourceId": "src-budget-submission",
+          "declarationSourceId": "src-iaac-anar"
+        },
+        {
+          "name": "Г.Лувсанжамц",
+          "role": "sponsor",
+          "label": "Хамтран санаачлагч, өргөн мэдүүлсэн",
+          "sourceId": "src-budget-sponsors",
+          "date": "2026-09-29",
+          "submissionSourceId": "src-budget-submission",
+          "declarationSourceId": "src-iaac-luvsanjamts"
+        },
+        {
+          "name": "Б.Мөнхсоёл",
+          "role": "sponsor",
+          "label": "Хамтран санаачлагч, өргөн мэдүүлсэн",
+          "sourceId": "src-budget-sponsors",
+          "date": "2026-09-29",
+          "submissionSourceId": "src-budget-submission",
+          "declarationSourceId": "src-iaac-munkhsoyol"
+        },
+        {
+          "name": "Г.Хосбаяр",
+          "role": "sponsor",
+          "label": "Хамтран санаачлагч, өргөн мэдүүлсэн",
+          "sourceId": "src-budget-sponsors",
+          "date": "2026-09-29",
+          "submissionSourceId": "src-budget-submission",
+          "declarationSourceId": "src-iaac-khosbayar"
+        },
+        {
+          "name": "Ц.Баатархүү",
+          "memberId": "mp-012",
+          "role": "sponsor",
+          "label": "Хамтран санаачлагч",
+          "sourceId": "src-budget-sponsors",
+          "declarationSourceId": "src-iaac-baatarkhuu"
+        },
+        {
+          "name": "О.Батнайрамдал",
+          "memberId": "mp-011",
+          "role": "sponsor",
+          "label": "Хамтран санаачлагч",
+          "sourceId": "src-budget-sponsors",
+          "declarationSourceId": "src-iaac-batnairamdal"
+        },
+        {
+          "name": "П.Наранбаяр",
+          "memberId": "mp-006",
+          "role": "sponsor",
+          "label": "Хамтран санаачлагч",
+          "sourceId": "src-budget-sponsors",
+          "declarationSourceId": "src-iaac-naranbayar"
+        },
+        {
+          "name": "Ж.Бат-Эрдэнэ",
+          "memberId": "mp-005",
+          "role": "recipient",
+          "label": "Төслийг хүлээн авсан УИХ-ын дэд дарга",
+          "sourceId": "src-budget-submission",
+          "date": "2026-09-29"
+        }
+      ],
+      "texts": [
+        {
+          "title": "2026.09.28-ны төслийн эх",
+          "sourceId": "src-budget-amendment-text"
+        }
+      ],
+      "declarationGap": "АТГ-ын нээлттэй систем дэх санаачлагчийн бүртгэлээс тайлант 2025 оныг сонгож үзнэ. Мэдүүлгийн дүн, гаргасан огноог эх бичлэгээс хараахан баталгаажуулаагүй. Төслийг 2026 онд өргөн мэдүүлсэн."
+    },
+    {
+      "id": "bill-state-budget-2026",
+      "title": "Монгол Улсын 2026 оны төсвийн тухай",
+      "summary": "Монгол Улсын 2026 оны төсвийн орлого, зарлага, санхүүжилтийг тогтоосон хууль.",
+      "stages": [
+        {
+          "status": "submitted",
+          "label": "Өргөн мэдүүлсэн",
+          "date": "2025-09-01",
+          "sourceId": "src-budget-annual-submission",
+          "description": "Монгол Улсын Засгийн газар 2026 оны төсвийн хуулийн төслийг өргөн мэдүүлэв."
+        },
+        {
+          "status": "adopted",
+          "label": "Эцэслэн баталсан",
+          "date": "2025-11-12",
+          "sourceId": "src-budget-annual-final",
+          "description": "Төслийг бүхэлд нь батлах санал хураалтад 96 гишүүн оролцож, 69 нь дэмжив."
+        }
+      ],
+      "participants": [
+        {
+          "name": "Монгол Улсын Засгийн газар",
+          "role": "sponsor",
+          "label": "Төсөл санаачлагч байгууллага",
+          "sourceId": "src-budget-annual-submission",
+          "date": "2025-09-01"
+        }
+      ],
+      "texts": [
+        {
+          "title": "2025.09.01-ний төслийн эх",
+          "sourceId": "src-budget-annual-draft"
+        },
+        {
+          "title": "Батлагдсан хуулийн эх",
+          "sourceId": "src-budget-annual-law"
+        }
+      ]
+    }
+  ],
+  "sittings": [
+    {
+      "id": "sitting-2025-11-12",
+      "date": "2025-11-12",
+      "label": "2025.11.12-ны нэгдсэн хуралдаан",
+      "session": "2025-autumn",
+      "sessionLabel": "2025 оны намрын ээлжит чуулган",
+      "sourceId": "src-budget-annual-attendance",
+      "coverage": "partial",
+      "eligible": 1
+    },
+    {
+      "id": "sitting-2026-10-23",
+      "date": "2026-10-23",
+      "label": "2026.10.23-ны нэгдсэн хуралдаан",
+      "session": "2026-autumn",
+      "sessionLabel": "2026 оны намрын ээлжит чуулган",
+      "sourceId": "src-budget-amendment-decision",
+      "coverage": "partial",
+      "eligible": 1
+    }
+  ],
+  "attendance": [
+    {
+      "sittingId": "sitting-2025-11-12",
+      "memberId": "mp-001",
+      "label": "Хоцорсон · 5 минут",
+      "status": "late",
+      "sourceId": "src-budget-annual-attendance"
+    },
+    {
+      "sittingId": "sitting-2025-11-12",
+      "memberId": "mp-005",
+      "label": "Хоцорсон · 10 минут",
+      "status": "late",
+      "sourceId": "src-budget-annual-attendance"
+    },
+    {
+      "sittingId": "sitting-2025-11-12",
+      "memberId": "mp-007",
+      "label": "Хоцорсон · 1 цаг 37 минут",
+      "status": "late",
+      "sourceId": "src-budget-annual-attendance"
+    },
+    {
+      "sittingId": "sitting-2025-11-12",
+      "memberId": "mp-009",
+      "label": "Хоцорсон · 6 минут",
+      "status": "late",
+      "sourceId": "src-budget-annual-attendance"
+    },
+    {
+      "sittingId": "sitting-2025-11-12",
+      "memberId": "mp-010",
+      "label": "Томилолттой",
+      "status": "assignment",
+      "sourceId": "src-budget-annual-attendance"
+    },
+    {
+      "sittingId": "sitting-2025-11-12",
+      "memberId": "mp-012",
+      "label": "Хоцорсон · 1 цаг 12 минут",
+      "status": "late",
+      "sourceId": "src-budget-annual-attendance"
+    },
+    {
+      "sittingId": "sitting-2025-11-12",
+      "memberId": "mp-015",
+      "label": "Хоцорсон · 15 минут",
+      "status": "late",
+      "sourceId": "src-budget-annual-attendance"
+    },
+    {
+      "sittingId": "sitting-2025-11-12",
+      "memberId": "mp-004",
+      "label": "Хоцорсон · 2 минут",
+      "status": "late",
+      "sourceId": "src-budget-annual-attendance"
+    }
+  ],
+  "votes": [
+    {
+      "id": "vote-state-budget-2026-final",
+      "billId": "bill-state-budget-2026",
+      "sittingId": "sitting-2025-11-12",
+      "title": "Монгол Улсын 2026 оны төсвийн тухай хуулийн төслийг бүхэлд нь эцэслэн батлах",
+      "label": "Эцэслэн батлах",
+      "outcome": "Баталсан · 96 оролцож, 69 дэмжсэн",
+      "sourceId": "src-budget-annual-final",
+      "choices": [
+        {
+          "memberId": "mp-001",
+          "label": "Дэмжсэн",
+          "sourceId": "src-budget-annual-rollcall"
+        },
+        {
+          "memberId": "mp-002",
+          "label": "Дэмжсэн",
+          "sourceId": "src-budget-annual-rollcall"
+        },
+        {
+          "memberId": "mp-003",
+          "label": "Дэмжсэн",
+          "sourceId": "src-budget-annual-rollcall"
+        },
+        {
+          "memberId": "mp-004",
+          "label": "Дэмжсэн",
+          "sourceId": "src-budget-annual-rollcall"
+        },
+        {
+          "memberId": "mp-005",
+          "label": "Дэмжсэн",
+          "sourceId": "src-budget-annual-rollcall"
+        },
+        {
+          "memberId": "mp-006",
+          "label": "Дэмжсэн",
+          "sourceId": "src-budget-annual-rollcall"
+        },
+        {
+          "memberId": "mp-007",
+          "label": "Дэмжсэн",
+          "sourceId": "src-budget-annual-rollcall"
+        },
+        {
+          "memberId": "mp-009",
+          "label": "Дэмжсэн",
+          "sourceId": "src-budget-annual-rollcall"
+        },
+        {
+          "memberId": "mp-012",
+          "label": "Дэмжсэн",
+          "sourceId": "src-budget-annual-rollcall"
+        },
+        {
+          "memberId": "mp-013",
+          "label": "Дэмжсэн",
+          "sourceId": "src-budget-annual-rollcall"
+        },
+        {
+          "memberId": "mp-014",
+          "label": "Дэмжсэн",
+          "sourceId": "src-budget-annual-rollcall"
+        },
+        {
+          "memberId": "mp-015",
+          "label": "Дэмжсэн",
+          "sourceId": "src-budget-annual-rollcall"
+        },
+        {
+          "memberId": "mp-008",
+          "label": "Татгалзсан",
+          "sourceId": "src-budget-annual-rollcall"
+        },
+        {
+          "memberId": "mp-011",
+          "label": "Татгалзсан",
+          "sourceId": "src-budget-annual-rollcall"
+        },
+        {
+          "memberId": "mp-010",
+          "label": "Оролцоогүй",
+          "sourceId": "src-budget-annual-rollcall"
+        }
+      ]
+    },
+    {
+      "id": "vote-budget-transparency-2026-consider",
+      "billId": "bill-budget-transparency-2026",
+      "sittingId": "sitting-2026-10-23",
+      "title": "Төсвийн тухай хуулийн нэмэлт, өөрчлөлтийн төслийг үзэл баримтлалын хүрээнд хэлэлцэх",
+      "label": "Хэлэлцэх эсэх",
+      "outcome": "Хэлэлцэхийг дэмжээгүй",
+      "sourceId": "src-budget-amendment-decision",
+      "choices": []
+    }
+  ],
+  "declarations": []
+}
