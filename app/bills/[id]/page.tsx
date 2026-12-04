@@ -25,7 +25,7 @@ export default async function BillPage({ params }: { params: Promise<{ id: strin
 
   return (
     <div className={styles.page}>
-      <Breadcrumb items={[{ label: 'Хуулийн бүртгэл' }]} />
+      <Breadcrumb items={[{ label: 'Хууль, төсөл', href: '/bills/' }, { label: bill.title }]} />
       <header className={styles.hero}>
         <div className={styles.meta}>
           <Icon name="file" size={17} />

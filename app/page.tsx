@@ -1,45 +1,57 @@
 import Link from 'next/link';
-import { Icon } from '@/components/ui';
-import { PlacePicker } from '@/components/place-picker';
-import { chamberSeats, constituencies, members, places, term } from '@/lib/data';
+import { HomeLookup } from '@/components/home-lookup';
+import { BillCard } from '@/components/bill-card';
+import { Avatar, Icon } from '@/components/ui';
+import { bills, chamberSeats, constituencies, formatDate, members, places, sittings, snapshot, term, votes } from '@/lib/data';
 
-const paths = [
-  { icon: 'pin', title: 'Сүхбаатар, Чингэлтэй', href: '/districts/sukhbaatar-district/', description: '10-р тойрогт 2024 онд сонгогдсон зургаан гишүүн.', action: 'Тойргоо үзэх' },
-  { icon: 'scale', title: 'Гишүүдийг харьцуулах', href: '/compare/?left=mp-001&right=mp-010&session=sitting-2025-11-12', description: 'Нэг хуралдааны ирц, саналын бүртгэлийг зэрэгцүүлж үзэх.', action: 'Харьцуулах' },
-  { icon: 'file', title: 'Төсвийн тухай хуулийн төсөл', href: '/bills/bill-budget-transparency-2026/', description: '2026 оны есдүгээр сард өргөн мэдүүлсэн төслийн явц, санаачлагчид.', action: 'Төслийг үзэх' },
-];
+const sampleVote = votes.find(vote => vote.id === 'vote-state-budget-2026-final');
+const sampleSitting = sittings.find(sitting => sitting.id === sampleVote?.sittingId);
+const sampleMembers = members.filter(member => ['mp-001', 'mp-010'].includes(member.id));
+const comparisonUrl = `/compare/?left=mp-001&right=mp-010&session=${sampleSitting?.id ?? ''}&vote=${sampleVote?.id ?? ''}`;
 
 export default function HomePage() {
   return <>
-    <section className="hero" aria-labelledby="home-title">
-      <div className="hero-art" role="img" aria-label="Сүхбаатарын талбайн хойд талд байрлах Төрийн ордон"/>
-      <div className="container hero-inner">
-        <p className="hero-term"><span/> УЛСЫН ИХ ХУРАЛ <span className="hero-term-divider"/> {term}</p>
-        <h1 id="home-title">Таныг УИХ-д хэн<br className="desktop-break"/> <em>төлөөлдөг вэ?</em></h1>
-        <p className="hero-summary">Тойргийнхоо гишүүдийг олж, тэдний үйл ажиллагааг эх баримтаас нь хараарай.</p>
-        <PlacePicker places={places} initialId="sukhbaatar-district"/>
-        <Link className="hero-search" href="/members/"><Icon name="search" size={18}/>Гишүүний нэрээр хайх</Link>
+    <section className="home-intro" aria-labelledby="home-title">
+      <div className="container intro-grid">
+        <div className="intro-copy">
+          <p className="intro-term"><Icon name="landmark" size={19}/> {term} оны Улсын Их Хурал</p>
+          <h1 id="home-title">Таныг УИХ-д хэн <em>төлөөлдөг вэ?</em></h1>
+          <p className="intro-summary">Тойргийнхоо гишүүдийг олж, хуулийн явц, ирц, санал хураалтыг эх баримттай нь үзээрэй.</p>
+          <HomeLookup places={places}/>
+        </div>
+        <figure className="intro-picture">
+          <img src="/images/government-palace.webp" width={1500} height={887} fetchPriority="high" alt="Сүхбаатарын талбайгаас харагдах Төрийн ордон"/>
+          <figcaption><span>Төрийн ордон, Улаанбаатар</span><a href="https://commons.wikimedia.org/wiki/File:Government_Palace,_Ulaanbaator.jpg" target="_blank" rel="noreferrer">Bernard Gagnon · CC0</a></figcaption>
+        </figure>
       </div>
-      <a className="hero-credit" href="https://commons.wikimedia.org/wiki/File:Government_Palace,_Ulaanbaator.jpg" target="_blank" rel="noreferrer">Төрийн ордон · Bernard Gagnon / CC0</a>
     </section>
 
-    <div className="home-content">
-      <section className="container stats" aria-label="УИХ-ын бүтэц ба демогийн хамрах хүрээ">
-        <div className="stat"><span className="stat-icon"><Icon name="landmark"/></span><div><strong>{chamberSeats}</strong><span>УИХ-ын нийт суудал</span></div></div>
-        <div className="stat"><span className="stat-icon"><Icon name="pin"/></span><div><strong>{constituencies.length}</strong><span>Сонгуулийн тойрог</span></div></div>
-        <div className="stat"><span className="stat-icon"><Icon name="users"/></span><div><strong>{members.length}<small> / {chamberSeats}</small></strong><span>Демод багтсан гишүүн</span></div></div>
-        <Link className="stat stat-method" href="/methodology/"><span className="stat-icon"><Icon name="book"/></span><div><strong>Хамрах хүрээ</strong><span>Аргачлал ба эх сурвалж</span></div></Link>
+    <div className="container home-main">
+      <section className="coverage-strip" aria-label="Мэдээллийн хамрах хүрээ">
+        <div><Icon name="pin"/><span><strong>{constituencies.length} тойрог</strong>Сонгуулийн тойргийн мэдээлэл</span></div>
+        <div><Icon name="users"/><span><strong>{members.length} / {chamberSeats} гишүүн</strong>Демод багтсан танилцуулга</span></div>
+        <Link href="/methodology/"><Icon name="book"/><span><strong>Аргачлал ба эх сурвалж</strong>Шалгасан огноо · {formatDate(snapshot)}</span></Link>
       </section>
 
-      <section className="container home-paths" aria-labelledby="paths-heading">
-        <div className="home-section-heading"><div><p className="eyebrow">Демогоор үзэх</p><h2 id="paths-heading">Тойргоос эх баримт хүртэл</h2></div></div>
-        <div className="paths-grid">
-          {paths.map(path => <Link className="path-card" key={path.href} href={path.href}>
-            <span className="path-icon"><Icon name={path.icon} size={24}/></span>
-            <h3>{path.title}</h3><p>{path.description}</p><span className="path-action">{path.action}</span>
-          </Link>)}
-        </div>
-      </section>
+      <div className="home-explore">
+        <section className="home-bills" aria-labelledby="home-bills-title">
+          <div className="home-section-heading">
+            <div><h2 id="home-bills-title">Хууль, төсөл</h2><p>Санаачилгаас шийдвэр хүртэлх явцыг харах</p></div>
+            <Link className="button button-secondary" href="/bills/">Бүртгэлүүдийг үзэх</Link>
+          </div>
+          <div className="bill-list">{bills.map(bill => <BillCard bill={bill} key={bill.id}/>)}</div>
+        </section>
+
+        {sampleSitting && sampleVote && <section className="home-compare" aria-labelledby="home-compare-title">
+          <div className="home-section-heading"><div><h2 id="home-compare-title">Гишүүдийг харьцуулах</h2><p>Нэг хуралдаан, хоёр гишүүн</p></div></div>
+          <div className="comparison-example card">
+            <div className="example-date"><Icon name="calendar" size={18}/><time dateTime={sampleSitting.date}>{formatDate(sampleSitting.date)}</time></div>
+            <div className="example-members">{sampleMembers.map(member => <div key={member.id}><Avatar member={member} size="sm"/><strong>{member.shortName}</strong></div>)}</div>
+            <p>Төсвийн санал хураалтын бүртгэл болон тухайн өдрийн ирцийг зэрэгцүүлж хараарай.</p>
+            <Link className="button button-primary" href={comparisonUrl}><Icon name="scale" size={18}/>Харьцуулалтыг нээх</Link>
+          </div>
+        </section>}
+      </div>
     </div>
   </>;
 }

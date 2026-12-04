@@ -23,7 +23,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <main id="main-content" tabIndex={-1}>{children}</main>
     <footer className="site-footer"><div className="container footer-inner">
       <div><Brand/><p>Монгол Улсын Их Хурлын талаарх хараат бус лавлах.</p></div>
-      <div className="footer-links"><Link href="/methodology/">Аргачлал ба эх сурвалж</Link><Link href="/members/">Гишүүд</Link><Link href="/compare/">Харьцуулах</Link></div>
+      <nav className="footer-links" aria-label="Нэмэлт холбоос"><Link href="/methodology/">Аргачлал ба эх сурвалж</Link><Link href="/members/">Гишүүд</Link><Link href="/bills/">Хууль, төсөл</Link></nav>
     </div></footer>
   </body></html>;
 }
