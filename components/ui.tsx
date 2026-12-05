@@ -1,6 +1,8 @@
 import type { ReactNode } from 'react';
+import { participantPortrait } from '@/lib/participant-portraits';
 import Link from 'next/link';
 import { partyFor, type Member } from '@/lib/data';
+import styles from './party.module.css';
 
 const icons: Record<string, ReactNode> = {
   search: <><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></>,
@@ -37,14 +39,18 @@ export function Brand() {
 
 export function Avatar({ member, size = 'md' }: { member: Member; size?: 'sm' | 'md' | 'lg' }) {
   const initials = `${member.name[0]}${member.name.split(' ').at(-1)?.[0] ?? ''}`;
+  const portrait = member.portrait ?? participantPortrait(member.shortName);
   return <span className={`avatar avatar-${size}`} aria-hidden="true">
-    {member.portrait ? <img src={member.portrait.src} alt="" width={128} height={128} loading="lazy"/> : initials}
+    {portrait ? <img src={portrait.src} alt="" width={128} height={128} loading="lazy"/> : initials}
   </span>;
 }
 
 export function Party({ member }: { member: Member }) {
   const party = partyFor(member);
-  return <span className="party"><span style={{ backgroundColor: party.color }} aria-hidden="true"/>{party.name}</span>;
+  return <span className={styles.party}>
+    {party.emblem && <img className={styles.emblem} src={party.emblem.src} width={38} height={30} alt="" />}
+    {party.name}
+  </span>;
 }
 
 export function Breadcrumb({ items }: { items: { label: string; href?: string }[] }) {

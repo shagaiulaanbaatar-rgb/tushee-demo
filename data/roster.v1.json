@@ -213,7 +213,11 @@
         "MPP",
         "Mongolian People's Party"
       ],
-      "color": "#b44545"
+      "color": "#b44545",
+      "emblem": {
+        "src": "/images/parties/mpp.webp",
+        "sourceUrl": "https://pp-api.supremecourt.mn/uploads/mongol-ardyn-nam-logo-202607070949.png"
+      }
     },
     {
       "id": "dp",
@@ -223,7 +227,11 @@
         "DP",
         "Democratic Party"
       ],
-      "color": "#3c6db6"
+      "color": "#3c6db6",
+      "emblem": {
+        "src": "/images/parties/dp.webp",
+        "sourceUrl": "https://pp-api.supremecourt.mn/uploads/ardchilsan-nam-logo-202602110550.png"
+      }
     },
     {
       "id": "hun",
@@ -233,7 +241,11 @@
         "HUN",
         "HUN Party"
       ],
-      "color": "#8156a3"
+      "color": "#8156a3",
+      "emblem": {
+        "src": "/images/parties/hun.webp",
+        "sourceUrl": "https://pp-api.supremecourt.mn/uploads/huen-nam-logo-202607070929.png"
+      }
     },
     {
       "id": "national-coalition",
@@ -253,7 +265,11 @@
         "Civil Will–Green Party",
         "Civil Will Green Party"
       ],
-      "color": "#187d58"
+      "color": "#187d58",
+      "emblem": {
+        "src": "/images/parties/cwgp.webp",
+        "sourceUrl": "https://pp-api.supremecourt.mn/uploads/irgenij-zorig-nogoon-nam-logo-202607080200.jpg"
+      }
     }
   ],
   "constituencies": [

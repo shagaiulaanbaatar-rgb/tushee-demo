@@ -1,4 +1,5 @@
 import { Breadcrumb } from '@/components/ui'
+import { participantPortraits } from '@/lib/participant-portraits'
 import styles from '../compare/detail.module.css'
 
 export const metadata = { title: 'Зохиогчийн эрх' }
@@ -58,6 +59,13 @@ export default function LicensesPage() {
             <h3><a href={photo.file}>{photo.name}</a></h3>
             <p>{photo.author} · {photo.terms ? <a href={photo.terms}>{photo.license}</a> : photo.license}</p>
             <p className={styles.meta}>{photo.changes}</p>
+          </li>)}
+        </ul>
+        <h2>Гишүүдийн албан ёсны хөрөг</h2>
+        <p>Улсын Их Хурлын Тамгын газрын гишүүдийн танилцуулгад нийтэлсэн гэрэл зургуудыг WebP хэлбэрт хөрвүүлэв.</p>
+        <ul className={styles.recordList}>
+          {participantPortraits.map(({ name, profile }) => <li key={profile}>
+            <a href={profile}>{name}</a>
           </li>)}
         </ul>
       </div>

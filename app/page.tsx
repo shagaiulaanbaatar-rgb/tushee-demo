@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { HomeLookup } from '@/components/home-lookup';
 import { BillCard } from '@/components/bill-card';
 import { Avatar, Icon } from '@/components/ui';
-import { bills, chamberSeats, constituencies, formatDate, members, places, sittings, snapshot, term, votes } from '@/lib/data';
+import { bills, constituencies, formatDate, members, places, sittings, snapshot, votes } from '@/lib/data';
 
 const sampleVote = votes.find(vote => vote.id === 'vote-state-budget-2026-final');
 const sampleSitting = sittings.find(sitting => sitting.id === sampleVote?.sittingId);
@@ -15,7 +15,6 @@ export default function HomePage() {
       <img className="intro-picture" src="/images/government-palace.webp" width={1500} height={887} fetchPriority="high" alt=""/>
       <div className="container intro-grid">
         <div className="intro-copy">
-          <p className="intro-term">{term} оны Улсын Их Хурал</p>
           <h1 id="home-title">Таныг УИХ-д хэн <em>төлөөлдөг вэ?</em></h1>
           <p className="intro-summary">Төлөөлөгчөө олж, сонгуулийн мөрийн хөтөлбөр болон УИХ дахь үйл ажиллагаатай нь танилцаарай.</p>
         </div>
@@ -29,7 +28,6 @@ export default function HomePage() {
       </section>
       <section className="coverage-strip" aria-label="Мэдээллийн хамрах хүрээ">
         <div><strong>{constituencies.length}</strong><span>Сонгуулийн тойрог</span></div>
-        <div><strong>{members.length} / {chamberSeats}</strong><span>Демод багтсан гишүүн</span></div>
         <div className="snapshot-date"><Icon name="calendar" size={18}/><span>Мэдээлэл шалгасан огноо · {formatDate(snapshot)}</span></div>
       </section>
 

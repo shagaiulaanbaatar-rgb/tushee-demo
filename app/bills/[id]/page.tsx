@@ -2,7 +2,9 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Breadcrumb, Icon } from '@/components/ui'
 import { bills, declarations, formatDate, members, sittings, sourceFor, sources, votes } from '@/lib/data'
+import { participantPortrait } from '@/lib/participant-portraits'
 import styles from '../../compare/detail.module.css'
+import people from './participants.module.css'
 
 export function generateStaticParams() {
   return bills.map(({ id }) => ({ id }))
@@ -58,32 +60,42 @@ export default async function BillPage({ params }: { params: Promise<{ id: strin
           <section className={styles.section} aria-labelledby="bill-people">
             <h2 id="bill-people">Оролцогчид ба үүрэг</h2>
             {bill.participants.length ? (
-              <ul className={styles.recordList}>
+              <ul className={people.list}>
                 {bill.participants.map((participant) => {
                   const member = members.find(({ id }) => id === participant.memberId)
+                  const portrait = participantPortrait(participant.name) ?? member?.portrait
                   const date = participant.date ?? stages.find(({ sourceId }) => sourceId === participant.sourceId)?.date
                   const disclosures = declarations.filter(({ memberId }) => memberId === member?.id).sort((a, b) => b.year - a.year)
                   const disclosure = disclosures.find(({ year }) => year.toString() === date?.slice(0, 4)) ?? disclosures[0]
                   const disclosureAnchor = disclosure ? `declaration-${disclosure.year}` : 'declaration'
                   const disclosureSource = participant.declarationSourceId ? sourceFor(participant.declarationSourceId) : disclosureRegistry
                   return (
-                    <li key={`${participant.name}-${participant.role}`}>
-                      <div className={styles.meta}>{participant.label}{date && ` · ${formatDate(date)}`}</div>
-                      {member ? <Link className={`${styles.textLink} ${styles.recordTitle}`} href={`/members/${member.slug}`}>{participant.name}</Link> : <h3>{participant.name}</h3>}
-                      {member && participant.role !== 'recipient' && (
-                        <Link className={styles.textLink} href={`/members/${member.slug}/#${disclosureAnchor}`}>
-                          {participant.role === 'sponsor' ? 'Санаачлагчийн ХОМ үзэх' : 'Мэдүүлгийн бүртгэл үзэх'}
-                        </Link>
+                    <li className={people.row} key={`${participant.name}-${participant.role}`}>
+                      {portrait ? (
+                        <img className={people.portrait} src={portrait.src} width={150} height={200} loading="lazy" alt="" />
+                      ) : (
+                        <span className={people.institution} aria-hidden="true">
+                          <Icon name={participant.name === 'Монгол Улсын Засгийн газар' ? 'landmark' : 'users'} size={26} />
+                        </span>
                       )}
-                      {!member && participant.role === 'sponsor' && bill.declarationGap && (
-                        <details>
-                          <summary className={styles.disclosureToggle}>Санаачлагчийн ХОМ үзэх</summary>
-                          <div className={styles.missing}>
-                            <p><strong>{participant.name}</strong> · {bill.declarationGap}</p>
-                            {disclosureSource && <a className={styles.textLink} href={disclosureSource.url}>АТГ-ын мэдүүлгийн бүртгэл</a>}
-                          </div>
-                        </details>
-                      )}
+                      <div className={people.body}>
+                        <h3>{member ? <Link href={`/members/${member.slug}/`}>{participant.name}</Link> : participant.name}</h3>
+                        <div className={people.role}>{participant.label}{date && <> · <time dateTime={date}>{formatDate(date)}</time></>}</div>
+                        {member && participant.role !== 'recipient' && (
+                          <Link className={people.action} href={`/members/${member.slug}/#${disclosureAnchor}`}>
+                            {participant.role === 'sponsor' ? 'Санаачлагчийн ХОМ үзэх' : 'Мэдүүлгийн бүртгэл үзэх'}
+                          </Link>
+                        )}
+                        {!member && participant.role === 'sponsor' && bill.declarationGap && (
+                          <details>
+                            <summary className={styles.disclosureToggle}>Санаачлагчийн ХОМ үзэх</summary>
+                            <div className={styles.missing}>
+                              <p><strong>{participant.name}</strong> · {bill.declarationGap}</p>
+                              {disclosureSource && <a className={styles.textLink} href={disclosureSource.url}>АТГ-ын мэдүүлгийн бүртгэл</a>}
+                            </div>
+                          </details>
+                        )}
+                      </div>
                     </li>
                   )
                 })}

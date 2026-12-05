@@ -97,7 +97,7 @@ export function Directory() {
           <label htmlFor="member-search">Гишүүний нэрээр хайх</label>
           <div className={styles.searchField}>
             <Icon name="search"/>
-            <input id="member-search" type="search" placeholder="Жишээ нь С.Цэнгүүн, Tsenguun" defaultValue={query} ref={searchInput} onChange={event => change('q', event.target.value)}/>
+            <input id="member-search" type="search" defaultValue={query} ref={searchInput} onChange={event => change('q', event.target.value)}/>
             {query && <button type="button" className="icon-button" aria-label="Хайлтыг арилгах" onClick={() => { change('q', ''); searchInput.current?.focus(); }}><Icon name="close" size={18}/></button>}
           </div>
         </div>

@@ -2,31 +2,16 @@
 
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
-import { useEffect, useState, type FormEvent, type ReactNode } from 'react';
-import { Avatar, Icon, Party } from '@/components/ui';
-import { attendance, bills, formatDate, mandateLabel, members, sittings, term, votes, type Member } from '@/lib/data';
+import { useEffect, useState, type FormEvent } from 'react';
+import { Avatar, Icon } from '@/components/ui';
+import { formatDate, mandateLabel, members, sittings, votes, type Member } from '@/lib/data';
+import { AttendanceChart, MemberOverview, VoteComparison } from './comparison-sections';
 import styles from './compare.module.css';
 
-type Sitting = (typeof sittings)[number];
 type Vote = (typeof votes)[number];
 const sortedMembers = [...members].sort((a, b) => a.name.localeCompare(b.name, 'mn'));
 const initialLeft = members.find(({ id }) => id === 'mp-001') ?? sortedMembers[0];
 const initialRight = members.find(({ id }) => id === 'mp-010') ?? sortedMembers[1];
-
-function Metric({ title, icon, description, people, render }: {
-  title: string; icon: string; description?: ReactNode; people: Member[]; render: (member: Member) => ReactNode;
-}) {
-  return <section className={styles.metric}>
-    <h2><span className={styles.metricIcon}><Icon name={icon} size={19}/></span>{title}</h2>
-    {description && <div className={styles.definition}>{description}</div>}
-    <dl className={styles.values}>
-      {people.map(member => <div key={member.id}>
-        <dt>{member.shortName}</dt>
-        <dd>{render(member)}</dd>
-      </div>)}
-    </dl>
-  </section>;
-}
 
 function comparisonUrl(left: string, right: string, session: string, vote?: string) {
   const params = new URLSearchParams({ left, right, session });
@@ -34,13 +19,13 @@ function comparisonUrl(left: string, right: string, session: string, vote?: stri
   return `${window.location.pathname}?${params.toString()}`;
 }
 
-function CompareControls({ left, right, sitting, vote, warning }: {
-  left: Member; right: Member; sitting: Sitting; vote?: Vote; warning?: string;
+function CompareControls({ left, right, period, vote, warning }: {
+  left: Member; right: Member; period: string; vote?: Vote; warning?: string;
 }) {
-  const [sessionId, setSessionId] = useState(sitting.id);
+  const [sessionId, setSessionId] = useState(period);
   const [formError, setFormError] = useState('');
   const voteOptions = votes.filter(entry => entry.sittingId === sessionId);
-  const currentVote = sessionId === sitting.id ? vote : voteOptions[0];
+  const currentVote = sessionId === period ? vote : voteOptions[0];
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -68,8 +53,9 @@ function CompareControls({ left, right, sitting, vote, warning }: {
         </select>
       </div>)}
       <div className={styles.field}>
-        <label htmlFor="compare-session">Хуралдааны огноо</label>
+        <label htmlFor="compare-session">Харьцуулах хугацаа</label>
         <select id="compare-session" name="session" value={sessionId} onChange={event => setSessionId(event.target.value)}>
+          <option value="all">Бүх бүртгэл</option>
           {sittings.map(entry => <option key={entry.id} value={entry.id}>{entry.label}</option>)}
         </select>
       </div>
@@ -98,38 +84,36 @@ export default function CompareView() {
   const left = requestedLeft ?? initialLeft;
   const right = requestedRight && requestedRight.id !== left?.id ? requestedRight
     : initialRight?.id !== left?.id ? initialRight : initialLeft;
-  const sitting = requestedSitting ?? sittings[0];
-  const sameSittingVotes = votes.filter(({ sittingId }) => sittingId === sitting?.id);
+  const period = requestedSitting?.id ?? 'all';
+  const sameSittingVotes = votes.filter(({ sittingId }) => sittingId === period);
   const requestedVote = sameSittingVotes.find(({ id }) => id === voteParam);
   const vote = requestedVote ?? sameSittingVotes[0];
   const invalidMember = Boolean((leftParam && !requestedLeft) || (rightParam && !requestedRight));
   const identical = Boolean(leftParam && leftParam === rightParam);
-  const invalidTime = Boolean((sessionParam && !requestedSitting) || (voteParam && !requestedVote));
+  const invalidTime = Boolean((sessionParam && sessionParam !== 'all' && !requestedSitting) || (voteParam && !requestedVote));
   const invalidQuery = invalidMember || identical || invalidTime;
   const needsCanonicalUrl = !leftParam || !rightParam || !sessionParam || (vote && !voteParam);
 
   useEffect(() => {
-    if (left && right && sitting && needsCanonicalUrl && !invalidQuery) {
-      window.history.replaceState(null, '', comparisonUrl(left.id, right.id, sitting.id, vote?.id));
+    if (left && right && needsCanonicalUrl && !invalidQuery) {
+      window.history.replaceState(null, '', comparisonUrl(left.id, right.id, period, vote?.id));
     }
-  }, [left, right, sitting, vote, needsCanonicalUrl, invalidQuery]);
+  }, [left, right, period, vote, needsCanonicalUrl, invalidQuery]);
 
-  if (!left || !right || !sitting) return <p className={styles.definition}>Харьцуулах мэдээлэл цуглуулаагүй.</p>;
+  if (!left || !right) return <p className={styles.definition}>Харьцуулах мэдээлэл цуглуулаагүй.</p>;
 
   const people = [left, right];
-  const observed = attendance.filter(({ sittingId }) => sitting.id === sittingId);
-  const partial = sitting.coverage === 'partial';
   const warning = identical ? 'Холбоосод нэг гишүүнийг хоёр удаа сонгосон байна. Хоёр өөр гишүүн сонгоно уу.'
     : invalidQuery ? 'Холбоосын зарим мэдээлэл олдсонгүй. Сонголтоо шалгаад дахин харьцуулна уу.' : undefined;
 
   return <>
-    <CompareControls key={params.toString()} left={left} right={right} sitting={sitting} vote={vote} warning={warning}/>
+    <CompareControls key={params.toString()} left={left} right={right} period={period} vote={vote} warning={warning}/>
 
     <section className={styles.summary} aria-labelledby="compare-results">
       <div className={styles.summaryHead}>
         <div>
-          <h2 id="compare-results" tabIndex={-1}>Харьцуулалтын дүн</h2>
-          <p><Icon name="calendar" size={17}/><time dateTime={sitting.date}>{formatDate(sitting.date)}</time></p>
+          <h2 id="compare-results" tabIndex={-1}>{requestedSitting ? 'Хуралдааны харьцуулалт' : 'Ерөнхий харьцуулалт'}</h2>
+          <p><Icon name="calendar" size={17}/>{requestedSitting ? <time dateTime={requestedSitting.date}>{formatDate(requestedSitting.date)}</time> : `Бүртгэгдсэн ${sittings.length} хуралдаан · ${votes.length} санал хураалт`}</p>
         </div>
       </div>
       <div className={styles.people}>
@@ -138,44 +122,10 @@ export default function CompareView() {
           <div><strong>{member.shortName}</strong><span>{mandateLabel(member)}</span></div>
         </Link>)}
       </div>
-      {partial && <p className={styles.coverage}><Icon name="info" size={18}/><span>Энэ хуралдааны зарим мэдээлэл бүртгэгдээгүй. Баримт байгаа үзүүлэлтийг доор харуулав.</span></p>}
     </section>
 
-    <Metric title="Хуралдааны ирц" icon="calendar" people={people} render={member => {
-      const records = observed.filter(entry => entry.memberId === member.id);
-      if (!records.length) return <p className={styles.unavailable}>Ирцийн мэдээлэл олдсонгүй.</p>;
-      const present = Number(records.some(({ status }) => status === 'present' || status === 'late'));
-      return <>
-        <p><strong className={styles.valueNumber}>{present}/{sitting.eligible}</strong> хуралдаанд ирсэн</p>
-        {records.map(record => <p key={`${record.status}-${record.sourceId}`}>{record.label}</p>)}
-      </>;
-    }}/>
-
-    <Metric title="Санал хураалт" icon="check" people={people} description={vote ? <>
-      <p>{vote.title}</p>
-      <div className={styles.inlineActions}>
-        <Link href={`/bills/${vote.billId}/#${vote.id}`}>Санал хураалтын бүртгэл</Link>
-      </div>
-    </> : 'Сонгосон хуралдааны санал хураалтын бүртгэл олдсонгүй.'} render={member => {
-      const choice = vote?.choices.find(entry => entry.memberId === member.id);
-      return choice ? <p><strong>{choice.label}</strong></p> : <p className={styles.unavailable}>Тухайн гишүүний саналын мэдээлэл олдсонгүй.</p>;
-    }}/>
-
-    <Metric title="Сонгогдсон хэлбэр" icon="users" description={`${term} оны бүрэн эрх`} people={people} render={member => <>
-      <p><strong>{mandateLabel(member)}</strong></p><div><Party member={member}/></div>
-    </>}/>
-
-    <Metric title="Санаачилсан төсөл" icon="file" people={people} description="Түшээ.mn-д бүртгэгдсэн төслүүдийн мэдээлэл." render={member => {
-      const sponsored = bills.filter(bill => bill.participants.some(({ memberId, role }) => memberId === member.id && role === 'sponsor'));
-      const adopted = sponsored.filter(bill => bill.stages.some(({ status }) => status === 'adopted'));
-      const joint = sponsored.filter(bill => bill.participants.filter(({ role }) => role === 'sponsor').length > 1);
-      if (!sponsored.length) return <p className={styles.unavailable}>Санаачилсан төслийн бүртгэл олдсонгүй.</p>;
-      return <>
-        <p><strong className={styles.valueNumber}>{sponsored.length}</strong> төсөл бүртгэгдсэн</p>
-        {joint.length > 0 && <p>{joint.length} төслийг хамтран санаачилсан.</p>}
-        <p>{adopted.length ? `${adopted.length} төсөл батлагдсан.` : 'Батлагдсан төслийн бүртгэл олдсонгүй.'}</p>
-        {sponsored.map(bill => <Link key={bill.id} href={`/bills/${bill.id}/`}>{bill.title}</Link>)}
-      </>;
-    }}/>
+    <AttendanceChart people={people} sessions={requestedSitting ? [requestedSitting] : sittings}/>
+    <VoteComparison people={people} relevantVotes={requestedSitting ? (vote ? [vote] : []) : votes}/>
+    {!requestedSitting && <MemberOverview people={people}/>}
   </>;
 }

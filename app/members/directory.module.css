@@ -1,14 +1,9 @@
-.directoryHeading .coverage {
-  color: var(--muted);
-  font-size: .875rem;
-  font-weight: 600;
-}
 
 .controls {
   padding: clamp(1rem, 3vw, 1.5rem);
   background: var(--white);
   border: 1px solid var(--line);
-  border-radius: 4px;
+  border-radius: var(--radius-panel);
 }
 
 .searchRow {
@@ -36,7 +31,7 @@
   gap: .65rem;
   padding-inline: .875rem .25rem;
   border: 1px solid var(--line);
-  border-radius: 4px;
+  border-radius: var(--radius-control);
   background: var(--paper);
   color: var(--blue);
 }
@@ -122,7 +117,7 @@
   flex-direction: column;
   min-width: 0;
   border: 1px solid var(--line);
-  border-radius: 4px;
+  border-radius: var(--radius-panel);
   background: var(--white);
 }
 
@@ -143,7 +138,7 @@
   gap: .5rem;
   min-height: 44px;
   border: 1px solid var(--line);
-  border-radius: 4px;
+  border-radius: var(--radius-control);
   padding: .625rem .875rem;
   color: var(--blue);
   background: var(--white);
@@ -165,7 +160,7 @@
   margin-top: 1rem;
   padding: .75rem 1rem;
   border: 1px solid var(--line);
-  border-radius: 4px;
+  border-radius: var(--radius-panel);
   background: var(--white);
   box-shadow: 0 8px 30px #17273b21;
 }

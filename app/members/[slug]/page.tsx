@@ -71,7 +71,6 @@ export default async function MemberPage({ params }: { params: Promise<{ slug: s
             <div className={styles.meta}>
               <Party member={member} />
               <span>{mandateLabel(member)}</span>
-              {member.short && <span className={styles.pill}>Товч бүртгэл</span>}
             </div>
             {latestRole && (
               <div className={styles.actions}>

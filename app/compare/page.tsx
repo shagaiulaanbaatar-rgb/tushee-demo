@@ -11,7 +11,6 @@ export default function ComparePage() {
       <Breadcrumb items={[{ label: 'Харьцуулах' }]} />
       <header className="page-heading">
         <h1>Гишүүдийг харьцуулах</h1>
-        <p>Хуралдаанаа сонгоод хоёр гишүүний ирц, саналыг зэрэгцүүлж үзээрэй.</p>
       </header>
       <Suspense fallback={<p className={styles.loading}>Харьцуулалтын мэдээллийг уншиж байна.</p>}>
         <CompareView />
