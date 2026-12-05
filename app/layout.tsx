@@ -1,10 +1,7 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
-import '@fontsource/inter/400.css';
-import '@fontsource/inter/500.css';
-import '@fontsource/inter/600.css';
-import '@fontsource/inter/700.css';
+import '@fontsource-variable/manrope';
 import '@fontsource/pt-serif/700.css';
 import { Brand } from '@/components/ui';
 import { Navigation } from '@/components/nav';
@@ -23,7 +20,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <main id="main-content" tabIndex={-1}>{children}</main>
     <footer className="site-footer"><div className="container footer-inner">
       <div><Brand/><p>Монгол Улсын Их Хурлын талаарх хараат бус лавлах.</p></div>
-      <nav className="footer-links" aria-label="Нэмэлт холбоос"><Link href="/methodology/">Аргачлал ба эх сурвалж</Link><Link href="/members/">Гишүүд</Link><Link href="/bills/">Хууль, төсөл</Link></nav>
+      <nav className="footer-links" aria-label="Нэмэлт холбоос"><Link href="/methodology/">Аргачлал</Link><Link href="/licenses/">Зохиогчийн эрх</Link></nav>
     </div></footer>
   </body></html>;
 }

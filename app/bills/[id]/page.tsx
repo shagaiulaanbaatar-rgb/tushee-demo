@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { Breadcrumb, Icon, ShareButton, SourceButton } from '@/components/ui'
+import { Breadcrumb, Icon } from '@/components/ui'
 import { bills, declarations, formatDate, members, sittings, sourceFor, sources, votes } from '@/lib/data'
 import styles from '../../compare/detail.module.css'
 
@@ -34,10 +34,6 @@ export default async function BillPage({ params }: { params: Promise<{ id: strin
         </div>
         <h1 className={styles.heroTitle}>{bill.title}</h1>
         <p className={styles.heroCopy}>{bill.summary}</p>
-        <div className={styles.actions}>
-          {latest && <SourceButton source={sourceFor(latest.sourceId)} eventDate={latest.date} />}
-          <ShareButton />
-        </div>
       </header>
 
       <div className={`${styles.bodyGrid} ${styles.asideGrid}`}>
@@ -53,7 +49,6 @@ export default async function BillPage({ params }: { params: Promise<{ id: strin
                       <h3>{stage.label}</h3>
                       {stage.description && <p className={styles.eventDescription}>{stage.description}</p>}
                     </div>
-                    <SourceButton source={sourceFor(stage.sourceId)} eventDate={stage.date} />
                   </li>
                 ))}
               </ol>
@@ -75,23 +70,17 @@ export default async function BillPage({ params }: { params: Promise<{ id: strin
                     <li key={`${participant.name}-${participant.role}`}>
                       <div className={styles.meta}>{participant.label}{date && ` · ${formatDate(date)}`}</div>
                       {member ? <Link className={`${styles.textLink} ${styles.recordTitle}`} href={`/members/${member.slug}`}>{participant.name}</Link> : <h3>{participant.name}</h3>}
-                      <div className={styles.actions}>
-                        <SourceButton source={sourceFor(participant.sourceId)} eventDate={participant.submissionSourceId ? undefined : date} />
-                        {participant.submissionSourceId && (
-                          <SourceButton source={sourceFor(participant.submissionSourceId)} eventDate={date} label="Өргөн мэдүүлсэн баримт" />
-                        )}
-                        {member && participant.role !== 'recipient' && (
-                          <Link className={styles.actionLink} href={`/members/${member.slug}/#${disclosureAnchor}`}>
-                            {participant.role === 'sponsor' ? 'Санаачлагчийн ХОМ үзэх' : 'Мэдүүлгийн бүртгэл үзэх'}
-                          </Link>
-                        )}
-                      </div>
+                      {member && participant.role !== 'recipient' && (
+                        <Link className={styles.textLink} href={`/members/${member.slug}/#${disclosureAnchor}`}>
+                          {participant.role === 'sponsor' ? 'Санаачлагчийн ХОМ үзэх' : 'Мэдүүлгийн бүртгэл үзэх'}
+                        </Link>
+                      )}
                       {!member && participant.role === 'sponsor' && bill.declarationGap && (
                         <details>
                           <summary className={styles.disclosureToggle}>Санаачлагчийн ХОМ үзэх</summary>
                           <div className={styles.missing}>
                             <p><strong>{participant.name}</strong> · {bill.declarationGap}</p>
-                            {disclosureSource && <SourceButton source={disclosureSource} label="АТГ-ын бүртгэлийн эх сурвалж" />}
+                            {disclosureSource && <a className={styles.textLink} href={disclosureSource.url}>АТГ-ын мэдүүлгийн бүртгэл</a>}
                           </div>
                         </details>
                       )}
@@ -114,10 +103,7 @@ export default async function BillPage({ params }: { params: Promise<{ id: strin
                       <h3>{vote.label}</h3>
                       {vote.title !== vote.label && <p>{vote.title}</p>}
                       <p><strong>Дүн</strong> · {vote.outcome}</p>
-                      <div className={styles.actions}>
-                        <SourceButton source={sourceFor(vote.sourceId)} eventDate={sitting?.date} />
-                        <Link className={styles.actionLink} href={{ pathname: '/compare', query: { session: vote.sittingId, vote: vote.id } }}>Гишүүдийн саналыг харьцуулах</Link>
-                      </div>
+                      <Link className={styles.textLink} href={{ pathname: '/compare/', query: { session: vote.sittingId, vote: vote.id } }}>Гишүүдийн саналыг харьцуулах</Link>
                     </li>
                   )
                 })}
@@ -133,8 +119,7 @@ export default async function BillPage({ params }: { params: Promise<{ id: strin
               <ul className={styles.recordList}>
                 {bill.texts.map((entry) => (
                   <li key={entry.sourceId}>
-                    <h3>{entry.title}</h3>
-                    <SourceButton source={sourceFor(entry.sourceId)} />
+                    <a className={styles.textLink} href={sourceFor(entry.sourceId).url}>{entry.title}</a>
                   </li>
                 ))}
               </ul>

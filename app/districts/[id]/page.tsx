@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { Breadcrumb, Icon, ShareButton, SourceButton } from '@/components/ui';
+import { Breadcrumb, Icon } from '@/components/ui';
 import { MemberCard } from '@/components/member-card';
 import { byId, constituencies, formatDate, members, places, seatChanges, sourceFor, term } from '@/lib/data';
 import styles from '../districts.module.css';
@@ -39,7 +39,6 @@ export default async function DistrictPage({ params }: Props) {
           <ul>{neighbors.map(item => <li key={item.id}><Link href={`/districts/${item.id}/`}>{item.name}</Link></li>)}</ul>
         </div>}
       </div>
-      <ShareButton/>
     </header>
 
     <div className={styles.detailGrid}>
@@ -50,7 +49,6 @@ export default async function DistrictPage({ params }: Props) {
               <h2 id="district-members-title">2024 онд сонгогдсон гишүүд</h2>
               <p>Тус тойргийн {district.seats} суудлаас {roster.length} гишүүний мэдээлэл энд бий.</p>
             </div>
-            <SourceButton source={officialRoster} eventDate="2024-07-02" label="Сонгуулийн эх сурвалж"/>
           </div>
           {roster.length > 0 && <div className="member-grid district-members">
             {roster.map(member => <MemberCard member={member} key={member.id}/>)}
@@ -60,17 +58,16 @@ export default async function DistrictPage({ params }: Props) {
             <div>
               <h3>{roster.length ? 'Энд зарим гишүүний мэдээлэл бий' : 'Энэ тойргийн гишүүдийн мэдээллийг хараахан оруулаагүй'}</h3>
               <p>Бүх гишүүний нэрийг УИХ-ын сонгуулийн тэмдэглэлээс үзээрэй.</p>
-              <a className="button button-secondary" href={officialRoster.url} target="_blank" rel="noreferrer"><Icon name="external" size={16}/> Албан ёсны жагсаалтыг нээх <span className="sr-only">(шинэ таб)</span></a>
+              <a href={officialRoster.url}>Албан ёсны жагсаалт</a>
             </div>
           </div>}
         </section>
         <section className="page-section" aria-labelledby="district-changes-title">
           <h2 id="district-changes-title">Сонгуулийн дараах бүртгэл</h2>
           <div className="card district-change">
-            {changes.length > 0 ? changes.map(change => <div key={`${change.date}-${change.sourceId}`}><p>{formatDate(change.date)} · {change.description}</p><SourceButton source={sourceFor(change.sourceId)} eventDate={change.date}/></div>) : <>
+            {changes.length > 0 ? changes.map(change => <p key={`${change.date}-${change.sourceId}`}>{formatDate(change.date)} · {change.description}</p>) : (
               <p>{district.id === 10 ? 'УИХ-ын гишүүдийн жагсаалтад 2024 онд энэ тойргоос сонгогдсон зургаан хүн бүртгэлтэй байна. Суудлын өөрчлөлтийн тусдаа шийдвэрийг энэ хувилбарт бүртгээгүй.' : 'Суудлын өөрчлөлтийн талаарх мэдээллийг энэ хувилбарт хараахан оруулаагүй.'}</p>
-              {district.id === 10 && <SourceButton source={sourceFor('official-directory')} label="УИХ-ын гишүүдийн жагсаалт"/>}
-            </>}
+            )}
           </div>
         </section>
       </div>
@@ -78,7 +75,6 @@ export default async function DistrictPage({ params }: Props) {
         <div className="card aside-card">
           <h2>Тойргийн нутаг дэвсгэр</h2>
           <p>{area.map(item => item.name).join(', ')}</p>
-          <SourceButton source={sourceFor(district.sourceId)} label="Тойргийн эх сурвалж"/>
         </div>
         <Link className="button button-secondary" href="/districts/"><Icon name="search" size={18}/> Өөр тойрог хайх</Link>
       </aside>

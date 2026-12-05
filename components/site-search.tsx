@@ -25,14 +25,14 @@ export function SiteSearch() {
       dialog.current?.showModal();
       input.current?.focus();
     }}><Icon name="search" size={19}/>Хайх</button>
-    <dialog ref={dialog} className="source-dialog search-dialog" aria-labelledby={`${id}-heading`} onClose={() => trigger.current?.focus()}
+    <dialog ref={dialog} className="search-dialog" aria-labelledby={`${id}-heading`} onClose={() => trigger.current?.focus()}
       onKeyDown={event => {
         if (event.key === 'Escape' && !event.nativeEvent.isComposing) {
           event.preventDefault();
           dialog.current?.close();
         }
       }}>
-      <div className="source-dialog-top"><h2 id={`${id}-heading`}>Түшээ.mn-ээс хайх</h2><button type="button" className="icon-button" aria-label="Хаах" onClick={() => dialog.current?.close()}><Icon name="close"/></button></div>
+      <div className="search-dialog-top"><h2 id={`${id}-heading`}>Түшээ.mn-ээс хайх</h2><button type="button" className="icon-button" aria-label="Хаах" onClick={() => dialog.current?.close()}><Icon name="close"/></button></div>
       <label htmlFor={`${id}-query`}>Аймаг, дүүрэг, гишүүн эсвэл хуулийн нэр</label>
       <div className="place-field"><Icon name="search"/><input ref={input} id={`${id}-query`} type="search" autoComplete="off" value={query}
         onChange={event => setQuery(event.target.value)} placeholder="Жишээ нь Сүхбаатар, Цэнгүүн, төсөв"/></div>

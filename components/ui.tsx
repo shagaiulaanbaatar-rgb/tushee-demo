@@ -2,8 +2,6 @@ import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { partyFor, type Member } from '@/lib/data';
 
-export { SourceButton, ShareButton } from './actions';
-
 const icons: Record<string, ReactNode> = {
   search: <><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></>,
   pin: <><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></>,

@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { constituencies, members, normalize, parties, partyFor, type Member } from '@/lib/data';
-import { Icon, ShareButton } from '@/components/ui';
+import { Icon } from '@/components/ui';
 import { MemberCard } from '@/components/member-card';
 import styles from './directory.module.css';
 
@@ -126,7 +126,6 @@ export function Directory() {
       <p role="status"><strong>{visible.length}</strong> гишүүн</p>
       {(query || active.length > 0) && <div className="button-row">
         <button type="button" className="button button-text" onClick={clear}>Бүгдийг арилгах</button>
-        <ShareButton label="Хайлтын холбоос хуулах"/>
       </div>}
     </div>
     <div className={styles.results}>

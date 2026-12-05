@@ -3,8 +3,8 @@
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { useEffect, useState, type FormEvent, type ReactNode } from 'react';
-import { Avatar, Icon, Party, ShareButton, SourceButton } from '@/components/ui';
-import { attendance, bills, formatDate, mandateLabel, members, sittings, sourceFor, term, votes, type Member } from '@/lib/data';
+import { Avatar, Icon, Party } from '@/components/ui';
+import { attendance, bills, formatDate, mandateLabel, members, sittings, term, votes, type Member } from '@/lib/data';
 import styles from './compare.module.css';
 
 type Sitting = (typeof sittings)[number];
@@ -131,7 +131,6 @@ export default function CompareView() {
           <h2 id="compare-results" tabIndex={-1}>Харьцуулалтын дүн</h2>
           <p><Icon name="calendar" size={17}/><time dateTime={sitting.date}>{formatDate(sitting.date)}</time></p>
         </div>
-        {!invalidQuery && <ShareButton label="Харьцуулалтын холбоос хуулах"/>}
       </div>
       <div className={styles.people}>
         {people.map(member => <Link className={styles.person} href={`/members/${member.slug}/`} key={member.id}>
@@ -142,17 +141,13 @@ export default function CompareView() {
       {partial && <p className={styles.coverage}><Icon name="info" size={18}/><span>Энэ хуралдааны зарим мэдээлэл бүртгэгдээгүй. Баримт байгаа үзүүлэлтийг доор харуулав.</span></p>}
     </section>
 
-    <Metric title="Хуралдааны ирц" icon="calendar" people={people} description={
-      <div className={styles.inlineActions}><SourceButton source={sourceFor(sitting.sourceId)} eventDate={sitting.date} label="Хуралдааны эх сурвалж"/></div>
-    } render={member => {
+    <Metric title="Хуралдааны ирц" icon="calendar" people={people} render={member => {
       const records = observed.filter(entry => entry.memberId === member.id);
       if (!records.length) return <p className={styles.unavailable}>Ирцийн мэдээлэл олдсонгүй.</p>;
       const present = Number(records.some(({ status }) => status === 'present' || status === 'late'));
       return <>
         <p><strong className={styles.valueNumber}>{present}/{sitting.eligible}</strong> хуралдаанд ирсэн</p>
-        {records.map(record => <div className={styles.observation} key={`${record.status}-${record.sourceId}`}>
-          <p>{record.label}</p><SourceButton source={sourceFor(record.sourceId)} eventDate={sitting.date}/>
-        </div>)}
+        {records.map(record => <p key={`${record.status}-${record.sourceId}`}>{record.label}</p>)}
       </>;
     }}/>
 
@@ -160,16 +155,14 @@ export default function CompareView() {
       <p>{vote.title}</p>
       <div className={styles.inlineActions}>
         <Link href={`/bills/${vote.billId}/#${vote.id}`}>Санал хураалтын бүртгэл</Link>
-        <SourceButton source={sourceFor(vote.sourceId)} eventDate={sitting.date}/>
       </div>
     </> : 'Сонгосон хуралдааны санал хураалтын бүртгэл олдсонгүй.'} render={member => {
       const choice = vote?.choices.find(entry => entry.memberId === member.id);
-      return choice ? <><p><strong>{choice.label}</strong></p><SourceButton source={sourceFor(choice.sourceId)} eventDate={sitting.date}/></> : <p className={styles.unavailable}>Тухайн гишүүний саналын мэдээлэл олдсонгүй.</p>;
+      return choice ? <p><strong>{choice.label}</strong></p> : <p className={styles.unavailable}>Тухайн гишүүний саналын мэдээлэл олдсонгүй.</p>;
     }}/>
 
     <Metric title="Сонгогдсон хэлбэр" icon="users" description={`${term} оны бүрэн эрх`} people={people} render={member => <>
       <p><strong>{mandateLabel(member)}</strong></p><div><Party member={member}/></div>
-      <SourceButton source={sourceFor(member.sourceId)} eventDate="2024-06-28"/>
     </>}/>
 
     <Metric title="Санаачилсан төсөл" icon="file" people={people} description="Түшээ.mn-д бүртгэгдсэн төслүүдийн мэдээлэл." render={member => {
