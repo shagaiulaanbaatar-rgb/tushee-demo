@@ -24,7 +24,7 @@ export function SiteSearch() {
     <button ref={trigger} type="button" className="button button-secondary site-search-button" aria-haspopup="dialog" onClick={() => {
       dialog.current?.showModal();
       input.current?.focus();
-    }}><Icon name="search" size={19}/>Хайх</button>
+    }}><Icon name="search" size={19}/><span>Хайх</span></button>
     <dialog ref={dialog} className="search-dialog" aria-labelledby={`${id}-heading`} onClose={() => trigger.current?.focus()}
       onKeyDown={event => {
         if (event.key === 'Escape' && !event.nativeEvent.isComposing) {

@@ -5,6 +5,7 @@ import '@fontsource-variable/manrope';
 import '@fontsource/pt-serif/700.css';
 import { Brand } from '@/components/ui';
 import { Navigation } from '@/components/nav';
+import { themeBootstrap } from '@/lib/theme';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
-  return <html lang="mn"><body>
+  return <html lang="mn" suppressHydrationWarning><head><script dangerouslySetInnerHTML={{ __html: themeBootstrap }}/></head><body>
     <a className="skip-link" href="#main-content">Үндсэн хэсэг рүү очих</a>
     <Navigation/>
     <main id="main-content" tabIndex={-1}>{children}</main>
