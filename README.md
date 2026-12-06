@@ -15,7 +15,7 @@ npm run build
 npm run preview
 ```
 
-The last command serves the production export at `http://127.0.0.1:3000/`. Run it after stopping the dev server or set `TUSHEE_PREVIEW_PORT`.
+The last command serves the production export at `http://127.0.0.1:3000/`. Run it after stopping the dev server or set `TUSHEE_PREVIEW_PORT`. Both local modes use SQLite in `.tushee-local/` for demo feedback. The hosted Worker uses D1 with the tracked migrations. Each browser can update one topic choice per member. The market strip checks dated closing prices and national CPI on opening and every 15 minutes while visible.
 
 ## Walkthrough
 

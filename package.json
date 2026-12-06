@@ -7,8 +7,9 @@
     "node": "24.x"
   },
   "scripts": {
-    "dev": "next dev",
-    "build": "npm run validate && next build",
+    "dev": "node scripts/preview.mjs --dev",
+    "build": "npm run validate && next build && node scripts/build-worker.mjs",
+    "db:generate": "drizzle-kit generate",
     "validate": "node scripts/validate.mjs",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "node --test tests/*.test.mjs",
@@ -26,6 +27,9 @@
     "@types/node": "^24.0.0",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
+    "drizzle-kit": "^0.31.11",
+    "drizzle-orm": "^0.45.4",
+    "esbuild": "^0.28.2",
     "typescript": "~5.9.3"
   }
 }

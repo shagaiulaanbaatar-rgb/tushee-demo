@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Avatar, Breadcrumb, Icon, Party } from '@/components/ui'
 import { CampaignPlatform } from '@/components/campaign-platform'
+import { MemberFeedback } from '@/components/feedback'
 import {
   attendance, bills, declarations, formatDate, mandateLabel, members, normalizeAmount, sittings,
   sourceFor, sources, term, votes,
@@ -10,6 +11,7 @@ import styles from '../../compare/detail.module.css'
 
 const sections = [
   { id: 'platform', label: 'Мөрийн хөтөлбөр' },
+  { id: 'feedback', label: 'Иргэдийн санал' },
   { id: 'identity', label: 'Үндсэн мэдээлэл' },
   { id: 'background', label: 'Боловсрол, туршлага' },
   { id: 'activity', label: 'Хууль тогтоох үйл ажиллагаа' },
@@ -93,6 +95,7 @@ export default async function MemberPage({ params }: { params: Promise<{ slug: s
       <div className={roles.length ? `${styles.bodyGrid} ${styles.asideGrid}` : styles.bodyGrid}>
         <div className={styles.stack}>
           <CampaignPlatform member={member}/>
+          <MemberFeedback key={member.id} member={{ id: member.id, shortName: member.shortName, slug: member.slug }}/>
           <section id="identity" className={styles.section}>
             <h2>Үндсэн мэдээлэл</h2>
             <dl className={styles.factList}>

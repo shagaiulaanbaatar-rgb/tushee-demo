@@ -1,6 +1,8 @@
 node_modules/
 .next/
 out/
+dist/
+.tushee-local/
 coverage/
 *.tsbuildinfo
 .env*

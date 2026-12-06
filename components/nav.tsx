@@ -11,6 +11,7 @@ const links = [
   { label: 'Гишүүд', shortLabel: 'Гишүүд', href: '/members/', icon: 'users' },
   { label: 'Хууль, төсөл', shortLabel: 'Хууль', href: '/bills/', icon: 'file' },
   { label: 'Харьцуулах', shortLabel: 'Харьцуулах', href: '/compare/', icon: 'scale' },
+  { label: 'Иргэдийн санал', shortLabel: 'Санал', href: '/feedback/', icon: 'feedback' },
 ];
 
 export function Navigation() {

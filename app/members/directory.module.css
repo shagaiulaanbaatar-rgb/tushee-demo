@@ -1,7 +1,7 @@
 
 .controls {
   padding: clamp(1rem, 3vw, 1.5rem);
-  background: var(--white);
+  background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
 }
@@ -86,7 +86,7 @@
   border-radius: 999px;
   padding: .35rem .75rem;
   color: var(--blue);
-  background: var(--white);
+  background: var(--surface);
   overflow-wrap: anywhere;
   font-size: .875rem;
   font-weight: 650;
@@ -118,7 +118,7 @@
   min-width: 0;
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
-  background: var(--white);
+  background: var(--surface);
 }
 
 .memberResult > :global(.member-card) {
@@ -141,7 +141,7 @@
   border-radius: var(--radius-control);
   padding: .625rem .875rem;
   color: var(--blue);
-  background: var(--white);
+  background: var(--surface);
   font-size: .875rem;
   font-weight: 680;
 }
@@ -161,7 +161,7 @@
   padding: .75rem 1rem;
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
-  background: var(--white);
+  background: var(--surface);
   box-shadow: 0 8px 30px #17273b21;
 }
 

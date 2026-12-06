@@ -2,7 +2,7 @@
   display: inline-flex;
   align-items: center;
   gap: .45rem;
-  color: #3d536a;
+  color: var(--muted);
   font-size: .875rem;
   font-weight: 650;
   line-height: 1.35;

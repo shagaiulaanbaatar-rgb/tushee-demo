@@ -68,7 +68,7 @@
   border: 1px solid var(--line);
   border-radius: var(--radius-hero);
   border-top: 2px solid var(--bronze);
-  background-color: var(--white);
+  background-color: var(--surface);
   color: var(--ink);
 }
 .detailHeader h1 { margin-top: .4rem; }
@@ -83,7 +83,7 @@
   padding: .25rem .7rem;
   border: 1px solid var(--line);
   border-radius: .55rem;
-  background-color: var(--white);
+  background-color: var(--surface);
   color: var(--blue);
   text-decoration: none;
 }

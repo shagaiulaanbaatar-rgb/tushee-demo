@@ -5,6 +5,7 @@ import '@fontsource-variable/manrope';
 import '@fontsource/pt-serif/700.css';
 import { Brand } from '@/components/ui';
 import { Navigation } from '@/components/nav';
+import { MarketTicker } from '@/components/market-ticker';
 import { themeBootstrap } from '@/lib/theme';
 import './globals.css';
 
@@ -17,11 +18,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return <html lang="mn" suppressHydrationWarning><head><script dangerouslySetInnerHTML={{ __html: themeBootstrap }}/></head><body>
     <a className="skip-link" href="#main-content">Үндсэн хэсэг рүү очих</a>
-    <Navigation/>
+    <MarketTicker/><Navigation/>
     <main id="main-content" tabIndex={-1}>{children}</main>
     <footer className="site-footer"><div className="container footer-inner">
       <div><Brand/><p>Монгол Улсын Их Хурлын талаарх хараат бус лавлах.</p></div>
-      <nav className="footer-links" aria-label="Нэмэлт холбоос"><Link href="/methodology/">Аргачлал</Link><Link href="/licenses/">Зохиогчийн эрх</Link></nav>
+      <nav className="footer-links" aria-label="Нэмэлт холбоос"><Link href="/feedback/">Иргэдийн санал</Link><Link href="/methodology/">Аргачлал</Link><Link href="/licenses/">Зохиогчийн эрх</Link></nav>
     </div></footer>
   </body></html>;
 }
