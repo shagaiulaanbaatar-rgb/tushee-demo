@@ -10,7 +10,8 @@ const links = [
   { label: 'Миний тойрог', shortLabel: 'Тойрог', href: '/districts/', icon: 'pin' },
   { label: 'Гишүүд', shortLabel: 'Гишүүд', href: '/members/', icon: 'users' },
   { label: 'Хууль, төсөл', shortLabel: 'Хууль', href: '/bills/', icon: 'file' },
-  { label: 'Харьцуулах', shortLabel: 'Харьцуулах', href: '/compare/', icon: 'scale' },
+  { label: 'Харьцуулах', shortLabel: 'Жиших', href: '/compare/', icon: 'scale' },
+  { label: 'Түшээ эрэмбэ', shortLabel: 'Эрэмбэ', href: '/ranking/', icon: 'trophy' },
   { label: 'Иргэдийн санал', shortLabel: 'Санал', href: '/feedback/', icon: 'feedback' },
 ];
 

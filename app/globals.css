@@ -252,7 +252,7 @@ select { appearance: none; color: var(--ink); width: 100%; border: 1px solid var
   .header-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .4rem .65rem; padding-top: .55rem; }
   .header-inner > .brand { grid-column: 1; }
   .header-actions { grid-column: 2; }
-  .site-nav { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr .85fr 1.5fr .85fr; gap: .1rem; padding-block: .18rem .45rem; }
+  .site-nav { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: .1rem; padding-block: .18rem .45rem; }
   .site-nav a { flex-direction: column; gap: .15rem; padding: .35rem .1rem; font-size: .875rem; min-height: 50px; }
   .site-nav a svg, .nav-compact { display: block; }
   .nav-wide { display: none; }
@@ -277,6 +277,8 @@ select { appearance: none; color: var(--ink); width: 100%; border: 1px solid var
 }
 
 @media (max-width: 450px) {
+  .site-nav { margin-inline: -.55rem; }
+  .site-nav a { font-size: .81rem; }
   .header-actions { gap: .3rem; }
   .site-search-button { width: 44px; padding: 0; }
   .site-search-button span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }

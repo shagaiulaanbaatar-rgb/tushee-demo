@@ -95,7 +95,7 @@ export default async function MemberPage({ params }: { params: Promise<{ slug: s
       <div className={roles.length ? `${styles.bodyGrid} ${styles.asideGrid}` : styles.bodyGrid}>
         <div className={styles.stack}>
           <CampaignPlatform member={member}/>
-          <MemberFeedback key={member.id} member={{ id: member.id, shortName: member.shortName, slug: member.slug }}/>
+          <MemberFeedback key={member.id} member={{ id: member.id, shortName: member.shortName }}/>
           <section id="identity" className={styles.section}>
             <h2>Үндсэн мэдээлэл</h2>
             <dl className={styles.factList}>

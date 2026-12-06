@@ -4,6 +4,8 @@ Snapshot checked on 4 December 2026 in Asia/Ulaanbaatar. The dataset covers 15 o
 
 ## Source register
 
+The quarterly ranking at `/ranking/` uses a separate cohort of the 78 constituency winners elected in 2024. Election parties and constituencies in `data/ranking-roster.json` follow the [2024 election results](https://ikon.mn/elections/2024/result). Names and new portraits are paired by numeric profile ID in [Parliament’s directory](https://old.parliament.mn/cv/). The two members named Д.Цогтбаатар have distinct IDs and constituencies. All quarterly measures, citizen ratings, achievements and scores in this view are simulated. A seed based on the quarter and member keeps each example stable, with regional work and citizen ratings also keyed to the locality.
+
 | Evidence | Event or effective date | Source and locator |
 | --- | --- | --- |
 | Constituency geography and allocated seats | 2023-12-21 | Parliament resolution 112, annex on PDF page 2. [Official boundary table](https://parliament.mn/files/6be0ee19b89540b8bd0506f81b4fe946/?d=1#page=2) |

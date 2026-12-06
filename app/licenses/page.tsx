@@ -63,6 +63,7 @@ export default function LicensesPage() {
         </ul>
         <h2>Гишүүдийн албан ёсны хөрөг</h2>
         <p>Улсын Их Хурлын Тамгын газрын гишүүдийн танилцуулгад нийтэлсэн гэрэл зургуудыг WebP хэлбэрт хөрвүүлэв.</p>
+        <p>«Түшээ эрэмбэ» хэсгийн нэмэлт хөргүүдийг <a href="https://old.parliament.mn/cv/">УИХ-ын гишүүдийн албан ёсны лавлахаас</a> авав.</p>
         <ul className={styles.recordList}>
           {participantPortraits.map(({ name, profile }) => <li key={profile}>
             <a href={profile}>{name}</a>
